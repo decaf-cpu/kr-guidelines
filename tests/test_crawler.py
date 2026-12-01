@@ -819,3 +819,12 @@ def test_fill_file_kinds_keeps_result_by_url():
     assert s.items["a"]["file_kinds"] == {"https://x.or.kr/download.php?n=1": "pdf"}
     fill_file_kinds(f, {"id": "kasl"}, s)
     assert f.calls == 1  # 이미 확인한 주소는 다시 받지 않음
+
+
+def test_legacy_tls_error_detection():
+    from gcrawler.fetch import _is_legacy_tls_error, LegacyTLSAdapter
+    import ssl
+    assert _is_legacy_tls_error(Exception("[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)"))
+    assert not _is_legacy_tls_error(Exception("[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed"))
+    ctx = LegacyTLSAdapter._context()
+    assert ctx.verify_mode == ssl.CERT_NONE and not ctx.check_hostname

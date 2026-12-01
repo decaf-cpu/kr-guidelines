@@ -8,10 +8,48 @@ import time
 import urllib.robotparser
 from urllib.parse import urlparse
 
+import ssl
+
 import requests
 import urllib3
+from requests.adapters import HTTPAdapter
 
 log = logging.getLogger(__name__)
+
+# 오래된 서버 설정(1024비트 DH 키 등)을 OpenSSL 3 기본 보안 수준이 거부할 때 나는 오류
+_LEGACY_TLS_ERRORS = ("dh_key_too_small", "dh key too small", "sslv3_alert_handshake_failure",
+                      "unsupported protocol", "unsafe legacy renegotiation", "legacy_sigalg")
+
+
+def _is_legacy_tls_error(exc: Exception) -> bool:
+    msg = str(exc).lower()
+    return any(k in msg for k in _LEGACY_TLS_ERRORS)
+
+
+class LegacyTLSAdapter(HTTPAdapter):
+    """보안 수준을 낮춘 TLS 연결 (SECLEVEL=0, 구형 재협상 허용, 인증서 검증 없음).
+
+    공개 진료지침 게시판 열람에만 쓰며, 일반 연결이 구형 TLS 설정 때문에
+    실패한 사이트에 한해 사용한다.
+    """
+
+    @staticmethod
+    def _context() -> ssl.SSLContext:
+        ctx = ssl.create_default_context()
+        ctx.check_hostname = False
+        ctx.verify_mode = ssl.CERT_NONE
+        ctx.set_ciphers("DEFAULT:@SECLEVEL=0")
+        ctx.minimum_version = ssl.TLSVersion.TLSv1
+        ctx.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
+        return ctx
+
+    def init_poolmanager(self, *args, **kwargs):
+        kwargs["ssl_context"] = self._context()
+        return super().init_poolmanager(*args, **kwargs)
+
+    def proxy_manager_for(self, *args, **kwargs):
+        kwargs["ssl_context"] = self._context()
+        return super().proxy_manager_for(*args, **kwargs)
 
 DEFAULT_UA = (
     "Mozilla/5.0 (compatible; KoreanGuidelineIndex/1.0; "
@@ -79,6 +117,7 @@ class Fetcher:
         self.host_delay: dict[str, float] = {}  # robots.txt의 Crawl-delay (기본 간격보다 길면 그 값)
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
         self.insecure_hosts: set[str] = set()
+        self.legacy_tls_hosts: set[str] = set()  # 구형 TLS 설정 때문에 낮은 보안 수준으로만 열리는 사이트
         self.blocked_hosts: set[str] = set()  # 방화벽 차단 페이지를 받은 사이트: 이번 실행 동안 더 요청하지 않음
         self.request_count = 0
 
@@ -99,6 +138,17 @@ class Fetcher:
             self._local.session = s
         return s
 
+    @property
+    def legacy_session(self) -> requests.Session:
+        """구형 TLS 사이트 전용 세션 (스레드마다 하나)."""
+        s = getattr(self._local, "legacy_session", None)
+        if s is None:
+            s = requests.Session()
+            s.headers.update(self.session.headers)
+            s.mount("https://", LegacyTLSAdapter())
+            self._local.legacy_session = s
+        return s
+
     def _wait(self, host: str) -> None:
         """같은 사이트에는 delay초 간격 보장 (다른 사이트끼리는 동시 진행)."""
         while True:
@@ -115,20 +165,35 @@ class Fetcher:
 
     def _raw_get(self, url: str, verify: bool, stream: bool = False, headers: dict | None = None) -> requests.Response:
         host = urlparse(url).netloc
+        kw = dict(timeout=self.timeout, stream=stream, allow_redirects=True, headers=headers)
+        if host in self.legacy_tls_hosts:
+            self._wait(host)
+            return self.legacy_session.get(url, verify=False, **kw)
         if host in self.insecure_hosts:
             verify = False
         self._wait(host)
         try:
-            return self.session.get(url, timeout=self.timeout, verify=verify, stream=stream, allow_redirects=True, headers=headers)
-        except requests.exceptions.SSLError:
-            if not verify:
-                raise
-            # 국내 학회 사이트는 중간 인증서 누락이 흔함 → 공개 페이지 열람에 한해 검증 없이 재시도
-            log.warning("SSL 검증 실패, 검증 없이 재시도: %s", host)
+            return self.session.get(url, verify=verify, **kw)
+        except requests.exceptions.SSLError as e:
+            if not _is_legacy_tls_error(e):
+                if not verify:
+                    raise
+                # 국내 학회 사이트는 중간 인증서 누락이 흔함 → 공개 페이지 열람에 한해 검증 없이 재시도
+                log.warning("SSL 검증 실패, 검증 없이 재시도: %s", host)
+                urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+                self.insecure_hosts.add(host)
+                self._wait(host)
+                try:
+                    return self.session.get(url, verify=False, **kw)
+                except requests.exceptions.SSLError as e2:
+                    if not _is_legacy_tls_error(e2):
+                        raise
+            # 1024비트 DH 키 등 구형 TLS 설정 → 보안 수준을 낮춘 연결로 재시도
+            log.warning("구형 TLS 설정, 낮은 보안 수준으로 재시도: %s", host)
             urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-            self.insecure_hosts.add(host)
+            self.legacy_tls_hosts.add(host)
             self._wait(host)
-            return self.session.get(url, timeout=self.timeout, verify=False, stream=stream, allow_redirects=True, headers=headers)
+            return self.legacy_session.get(url, verify=False, **kw)
 
     def allowed(self, url: str) -> bool:
         if not self.respect_robots:
