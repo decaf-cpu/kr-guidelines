@@ -21,7 +21,7 @@
   },
   "kges": {
    "id": "kges",
-   "run_at": "2026-12-01T18:34:16+09:00",
+   "run_at": "2026-12-01T18:59:14+09:00",
    "boards": [
     {
      "url": "https://www.e-ce.org",
@@ -39,11 +39,11 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:34:16+09:00"
+   "last_ok": "2026-12-01T18:59:14+09:00"
   },
   "kasl": {
    "id": "kasl",
-   "run_at": "2026-12-01T18:34:16+09:00",
+   "run_at": "2026-12-01T18:59:14+09:00",
    "boards": [
     {
      "url": "https://www.kasl.org/bbs/?code=guide",
@@ -61,11 +61,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:16+09:00"
+   "last_ok": "2026-12-01T18:59:14+09:00"
   },
   "kasid": {
    "id": "kasid",
-   "run_at": "2026-12-01T18:34:16+09:00",
+   "run_at": "2026-12-01T18:59:14+09:00",
    "boards": [
     {
      "url": "https://www.kasid.org/academic/education/guide/01",
@@ -83,7 +83,7 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:16+09:00"
+   "last_ok": "2026-12-01T18:59:14+09:00"
   },
   "kchugr": {
    "id": "kchugr",
@@ -107,7 +107,7 @@
   },
   "ksnm": {
    "id": "ksnm",
-   "run_at": "2026-12-01T18:34:16+09:00",
+   "run_at": "2026-12-01T18:59:14+09:00",
    "boards": [
     {
      "url": "https://www.jnmjournal.org",
@@ -125,11 +125,11 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:34:16+09:00"
+   "last_ok": "2026-12-01T18:59:14+09:00"
   },
   "ksc": {
    "id": "ksc",
-   "run_at": "2026-12-01T18:34:20+09:00",
+   "run_at": "2026-12-01T18:59:17+09:00",
    "boards": [
     {
      "url": "https://www.circulation.or.kr/bbs/index.php?code=guide&category=X",
@@ -147,33 +147,33 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:20+09:00"
+   "last_ok": "2026-12-01T18:59:17+09:00"
   },
   "kshf": {
    "id": "kshf",
-   "run_at": "2026-12-01T18:34:25+09:00",
+   "run_at": "2026-12-01T18:59:21+09:00",
    "boards": [
     {
      "url": "https://www.e-heartfailure.org",
      "name": "International Journal of Heart Failure",
      "source": "journal",
-     "pages": 0,
-     "rows": 0,
-     "matched": 0,
+     "pages": 1,
+     "rows": 13,
+     "matched": 8,
      "new": 0,
      "members_only": 0,
-     "error": "Europe PMC 접속 실패",
+     "error": null,
      "routed": {}
     }
    ],
-   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
-   "ok": false,
+   "error": null,
+   "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T17:32:51+09:00"
+   "last_ok": "2026-12-01T18:59:21+09:00"
   },
   "klcs": {
    "id": "klcs",
-   "run_at": "2026-12-01T18:34:16+09:00",
+   "run_at": "2026-12-01T18:59:14+09:00",
    "boards": [
     {
      "url": "https://www.livercancer.or.kr/html/?pmode=guidelines",
@@ -191,11 +191,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:16+09:00"
+   "last_ok": "2026-12-01T18:59:14+09:00"
   },
   "khrs": {
    "id": "khrs",
-   "run_at": "2026-12-01T18:34:26+09:00",
+   "run_at": "2026-12-01T18:59:21+09:00",
    "boards": [
     {
      "url": "https://www.k-hrs.org/expert/guide/atrial",
@@ -218,7 +218,7 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:26+09:00"
+   "last_ok": "2026-12-01T18:59:21+09:00"
   },
   "kscvi": {
    "id": "kscvi",
@@ -234,7 +234,7 @@
   },
   "kes": {
    "id": "kes",
-   "run_at": "2026-12-01T18:34:31+09:00",
+   "run_at": "2026-12-01T18:59:24+09:00",
    "boards": [
     {
      "url": "https://www.e-enm.org",
@@ -255,11 +255,11 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:34:31+09:00"
+   "last_ok": "2026-12-01T18:59:24+09:00"
   },
   "ksola": {
    "id": "ksola",
-   "run_at": "2026-12-01T18:34:27+09:00",
+   "run_at": "2026-12-01T18:59:22+09:00",
    "boards": [
     {
      "url": "https://www.lipid.or.kr/reference/guideline.php",
@@ -277,11 +277,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:27+09:00"
+   "last_ok": "2026-12-01T18:59:22+09:00"
   },
   "kta": {
    "id": "kta",
-   "run_at": "2026-12-01T18:34:40+09:00",
+   "run_at": "2026-12-01T18:59:25+09:00",
    "boards": [
     {
      "url": "https://www.thyroid.kr/board/list.html?code=c_guide",
@@ -303,7 +303,7 @@
   },
   "kda": {
    "id": "kda",
-   "run_at": "2026-12-01T18:34:28+09:00",
+   "run_at": "2026-12-01T18:59:23+09:00",
    "boards": [
     {
      "url": "https://www.diabetes.or.kr/bbs/?code=guide",
@@ -376,11 +376,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:28+09:00"
+   "last_ok": "2026-12-01T18:59:23+09:00"
   },
   "ksbmr": {
    "id": "ksbmr",
-   "run_at": "2026-12-01T18:35:08+09:00",
+   "run_at": "2026-12-01T18:59:34+09:00",
    "boards": [
     {
      "url": "https://e-jbm.org",
@@ -398,11 +398,11 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:35:08+09:00"
+   "last_ok": "2026-12-01T18:59:34+09:00"
   },
   "ksso": {
    "id": "ksso",
-   "run_at": "2026-12-01T18:35:12+09:00",
+   "run_at": "2026-12-01T18:59:38+09:00",
    "boards": [
     {
      "url": "https://www.kosso.or.kr/popup/obesity_cpg.html",
@@ -424,7 +424,7 @@
   },
   "ksn": {
    "id": "ksn",
-   "run_at": "2026-12-01T18:35:21+09:00",
+   "run_at": "2026-12-01T18:59:58+09:00",
    "boards": [
     {
      "url": "https://ksn.or.kr/bbs/?code=guideline_k",
@@ -442,11 +442,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:35:21+09:00"
+   "last_ok": "2026-12-01T18:59:58+09:00"
   },
   "kattd": {
    "id": "kattd",
-   "run_at": "2026-12-01T18:35:26+09:00",
+   "run_at": "2026-12-01T19:00:02+09:00",
    "boards": [
     {
      "url": "https://new.lungkorea.org/board/guide",
@@ -464,11 +464,11 @@
    "file_dates": 0,
    "file_kinds": 18,
    "ok": true,
-   "last_ok": "2026-12-01T18:35:26+09:00"
+   "last_ok": "2026-12-01T19:00:02+09:00"
   },
   "ksh": {
    "id": "ksh",
-   "run_at": "2026-12-01T18:34:23+09:00",
+   "run_at": "2026-12-01T18:59:20+09:00",
    "boards": [
     {
      "url": "https://www.koreanhypertension.org/reference/guide",
@@ -491,11 +491,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:23+09:00"
+   "last_ok": "2026-12-01T18:59:20+09:00"
   },
   "ksid": {
    "id": "ksid",
-   "run_at": "2026-12-01T18:35:45+09:00",
+   "run_at": "2026-12-01T19:00:32+09:00",
    "boards": [
     {
      "url": "https://www.ksid.or.kr/rang_board/list.html?code=ncov_guide_do",
@@ -517,25 +517,25 @@
   },
   "kcr": {
    "id": "kcr",
-   "run_at": "2026-12-01T18:35:56+09:00",
+   "run_at": "2026-12-01T19:00:32+09:00",
    "boards": [
     {
      "url": "https://www.jrd.or.kr",
      "name": "Journal of Rheumatic Diseases",
      "source": "journal",
-     "pages": 0,
-     "rows": 0,
-     "matched": 0,
+     "pages": 1,
+     "rows": 7,
+     "matched": 3,
      "new": 0,
      "members_only": 0,
-     "error": "Europe PMC 접속 실패",
+     "error": null,
      "routed": {}
     }
    ],
-   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
-   "ok": false,
+   "error": null,
+   "ok": true,
    "journal_only": true,
-   "last_ok": "2026-11-30T09:14:14+09:00"
+   "last_ok": "2026-12-01T19:00:32+09:00"
   },
   "ksat": {
    "id": "ksat",
@@ -558,7 +558,7 @@
   },
   "ksh-hema": {
    "id": "ksh-hema",
-   "run_at": "2026-12-01T18:35:57+09:00",
+   "run_at": "2026-12-01T19:00:44+09:00",
    "boards": [
     {
      "url": "https://www.bloodresearch.or.kr",
@@ -576,11 +576,11 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:35:57+09:00"
+   "last_ok": "2026-12-01T19:00:44+09:00"
   },
   "kgs": {
    "id": "kgs",
-   "run_at": "2026-12-01T18:36:03+09:00",
+   "run_at": "2026-12-01T19:00:58+09:00",
    "boards": [
     {
      "url": "https://www.e-agmr.org",
@@ -598,11 +598,11 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:36:03+09:00"
+   "last_ok": "2026-12-01T19:00:58+09:00"
   },
   "ksmo": {
    "id": "ksmo",
-   "run_at": "2026-12-01T18:36:01+09:00",
+   "run_at": "2026-12-01T19:00:56+09:00",
    "boards": [
     {
      "url": "https://www.ksmo.or.kr/Pages/Publication/publication03.aspx",
@@ -620,11 +620,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:36:01+09:00"
+   "last_ok": "2026-12-01T19:00:56+09:00"
   },
   "kpba": {
    "id": "kpba",
-   "run_at": "2026-12-01T18:34:19+09:00",
+   "run_at": "2026-12-01T18:59:17+09:00",
    "boards": [
     {
      "url": "https://www.kpba.kr/html/?pmode=guideline",
@@ -647,44 +647,44 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-01T18:34:19+09:00"
+   "last_ok": "2026-12-01T18:59:17+09:00"
   },
   "ksg": {
    "id": "ksg",
-   "run_at": "2026-12-01T18:34:16+09:00",
+   "run_at": "2026-12-01T18:59:14+09:00",
    "boards": [
     {
      "url": "https://gastrokorea.org/bbs2/index.php?code=guide2",
      "name": "소화기학회지에 발표된 진료지침",
      "source": "config",
-     "pages": 0,
-     "rows": 0,
-     "matched": 0,
+     "pages": 2,
+     "rows": 20,
+     "matched": 20,
      "new": 0,
      "members_only": 0,
-     "error": "목록 접속 실패"
+     "error": null
     },
     {
      "url": "https://gastrokorea.org/bbs2/index.php?code=guide3",
      "name": "임상진료지침 정보센터",
      "source": "config",
-     "pages": 0,
-     "rows": 0,
-     "matched": 0,
+     "pages": 1,
+     "rows": 8,
+     "matched": 6,
      "new": 0,
      "members_only": 0,
-     "error": "목록 접속 실패"
+     "error": null
     }
    ],
-   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "error": null,
    "file_dates": 0,
    "file_kinds": 0,
-   "ok": false,
-   "last_ok": "2026-11-27T10:43:27+09:00"
+   "ok": true,
+   "last_ok": "2026-12-01T18:59:14+09:00"
   },
   "kaaaci": {
    "id": "kaaaci",
-   "run_at": "2026-12-01T18:35:42+09:00",
+   "run_at": "2026-12-01T19:00:10+09:00",
    "boards": [
     {
      "url": "https://www.allergy.or.kr/board/treatment?gubun=1",
@@ -718,7 +718,7 @@
    "file_dates": 0,
    "file_kinds": 11,
    "ok": true,
-   "last_ok": "2026-12-01T18:35:42+09:00"
+   "last_ok": "2026-12-01T19:00:10+09:00"
   },
   "ksneo": {
    "id": "ksneo",
@@ -748,7 +748,7 @@
   },
   "kspghan": {
    "id": "kspghan",
-   "run_at": "2026-12-01T18:36:59+09:00",
+   "run_at": "2026-12-01T19:01:09+09:00",
    "boards": [
     {
      "url": "https://www.pghn.org",
@@ -766,11 +766,11 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:36:59+09:00"
+   "last_ok": "2026-12-01T19:01:09+09:00"
   },
   "kps": {
    "id": "kps",
-   "run_at": "2026-12-01T18:36:04+09:00",
+   "run_at": "2026-12-01T19:01:04+09:00",
    "boards": [
     {
      "url": "https://www.e-cep.org",
@@ -791,7 +791,7 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:36:04+09:00"
+   "last_ok": "2026-12-01T19:01:04+09:00"
   },
   "kspho": {
    "id": "kspho",
@@ -833,25 +833,25 @@
   },
   "kapard": {
    "id": "kapard",
-   "run_at": "2026-12-01T18:36:17+09:00",
+   "run_at": "2026-12-01T19:01:05+09:00",
    "boards": [
     {
      "url": "https://www.kapard.or.kr/community/guide.php",
      "name": "진료지침",
      "source": "config",
-     "pages": 0,
-     "rows": 0,
-     "matched": 0,
+     "pages": 1,
+     "rows": 16,
+     "matched": 16,
      "new": 0,
      "members_only": 0,
-     "error": "목록 접속 실패"
+     "error": null
     }
    ],
-   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "error": null,
    "file_dates": 0,
    "file_kinds": 0,
-   "ok": false,
-   "last_ok": "2026-11-27T10:44:20+09:00"
+   "ok": true,
+   "last_ok": "2026-12-01T19:01:05+09:00"
   },
   "kspc": {
    "id": "kspc",
@@ -868,7 +868,7 @@
   },
   "kspe": {
    "id": "kspe",
-   "run_at": "2026-12-01T18:37:07+09:00",
+   "run_at": "2026-12-01T19:01:32+09:00",
    "boards": [
     {
      "url": "https://www.e-apem.org",
@@ -886,7 +886,7 @@
    "error": null,
    "ok": true,
    "journal_only": true,
-   "last_ok": "2026-12-01T18:37:07+09:00"
+   "last_ok": "2026-12-01T19:01:32+09:00"
   },
   "kcns": {
    "id": "kcns",
@@ -958,7 +958,7 @@
   },
   "ksgo": {
    "id": "ksgo",
-   "run_at": "2026-12-01T18:38:02+09:00",
+   "run_at": "2026-12-01T19:02:47+09:00",
    "boards": [
     {
      "url": "https://www.ejgo.org",
@@ -969,7 +969,7 @@
      "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": "Europe PMC 접속 실패",
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
@@ -1044,49 +1044,45 @@
   },
   "ksmenop": {
    "id": "ksmenop",
-   "run_at": "2026-12-01T18:38:40+09:00",
+   "run_at": "2026-12-01T19:03:06+09:00",
    "boards": [
     {
      "url": "https://www.e-jmm.org",
      "name": "Journal of Menopausal Medicine",
      "source": "journal",
-     "pages": 1,
-     "rows": 10,
-     "matched": 4,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-01T18:38:40+09:00"
   },
   "ksog": {
    "id": "ksog",
-   "run_at": "2026-12-01T18:37:21+09:00",
+   "run_at": "2026-12-01T19:01:36+09:00",
    "boards": [
     {
      "url": "https://www.ogscience.org",
      "name": "Obstetrics & Gynecology Science",
      "source": "journal",
-     "pages": 1,
-     "rows": 14,
-     "matched": 7,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
-     "routed": {
-      "ksgo": 2,
-      "kses": 2,
-      "kscrh": 1
-     }
+     "error": "Europe PMC 접속 실패",
+     "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-01T18:37:21+09:00"
   },
@@ -1118,29 +1114,27 @@
   },
   "kosar": {
    "id": "kosar",
-   "run_at": "2026-12-01T18:37:31+09:00",
+   "run_at": "2026-12-01T19:01:52+09:00",
    "boards": [
     {
      "url": "https://www.eCERM.org",
      "name": "Clinical and Experimental Reproductive Medicine",
      "source": "journal",
-     "pages": 1,
-     "rows": 7,
-     "matched": 5,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
-     "routed": {
-      "ksfp": 4
-     }
+     "error": "Europe PMC 접속 실패",
+     "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-01T18:37:31+09:00"
   }
  },
- "updated": "2026-12-01T18:40:16+09:00",
- "requests": 132
+ "updated": "2026-12-01T19:05:04+09:00",
+ "requests": 116
 }
