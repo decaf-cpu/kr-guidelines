@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T12:47:30+09:00",
- "count": 519,
+ "updated": "2026-12-10T16:41:58+09:00",
+ "count": 520,
  "items": [
   {
    "id": "192455f016c5eadf",
@@ -15,12 +15,12 @@
    "lang": "ko",
    "attachments": [
     {
-     "name": "eyJpdiI6InMrMWwrWTk1RVIzb1RXa09sYmd0eGc9PSIsInZhbHVlIjoiYVRkYkRDcHlRWUUzdFJkVk1DSHJWQT09IiwibWFjIjoiMjVhYTQ1YjRjYWNhOTc5YWIyYjQwYmNmNzdjYzE0OWFmOWYwYTAzYzFmOTQyMTcwOGYxZGY1MzE0ZTMwMjIzZiIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InMrMWwrWTk1RVIzb1RXa09sYmd0eGc9PSIsInZhbHVlIjoiYVRkYkRDcHlRWUUzdFJkVk1DSHJWQT09IiwibWFjIjoiMjVhYTQ1YjRjYWNhOTc5YWIyYjQwYmNmNzdjYzE0OWFmOWYwYTAzYzFmOTQyMTcwOGYxZGY1MzE0ZTMwMjIzZiIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6Ilg3TnhCN2VrOUJST2VxUE1jQXBjeVE9PSIsInZhbHVlIjoiLzJuRVY2WVZoRHpPYnEwVjVPb2NqUT09IiwibWFjIjoiYzZhNzYxMzc1NTllYmE2NzRhOGNiZDllYWE1MmI5MWNiNWM1ZTMxZjVhOTRmYWY2NDlhMmUyMTlmOTNkMjIzYSIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ilg3TnhCN2VrOUJST2VxUE1jQXBjeVE9PSIsInZhbHVlIjoiLzJuRVY2WVZoRHpPYnEwVjVPb2NqUT09IiwibWFjIjoiYzZhNzYxMzc1NTllYmE2NzRhOGNiZDllYWE1MmI5MWNiNWM1ZTMxZjVhOTRmYWY2NDlhMmUyMTlmOTNkMjIzYSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -54,7 +54,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Im1ZRVBNdGRxZHliOWdrYzdTWEtaa0E9PSIsInZhbHVlIjoiamh4blZuSlI4by9NclJUUEduajVBdz09IiwibWFjIjoiYzQ2M2U4ZDI4OGJiMmJiNjdkODdjYWU4OTE4YWZmYWUyNzkwNzYwN2FiMTk5YjU1MzE1MzkyODQ3MTYxYTZhOSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkhvUGpwN1hkZDhrR3luWCtQMzJVR2c9PSIsInZhbHVlIjoiYU9SN2hiM002V2dvY2hSUzBCaWJqUT09IiwibWFjIjoiNGYxZWJhMzg0ZDAxZTY2NTRmNjRmMDRiZDE0NDUzMDI2YWZjNGMzYTk2OGJiZjZjMzdkMDgwNTI5MGNkMWEzNSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImRMTlV4aGpOczMwZXlBTEtpQTBoTmc9PSIsInZhbHVlIjoiY3JHdTFFaVhyVW5WS1ZNU2FBcWM4Zz09IiwibWFjIjoiMzk3NDAxYzdjMmZhOGRjYzEzZDNjZjE1ZjNlMzU1ODlhMDAyZmMzMDZlODc1YWU2MzM2MDBiMTc0ZjVlMWE1OSIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InMrMWwrWTk1RVIzb1RXa09sYmd0eGc9PSIsInZhbHVlIjoiYVRkYkRDcHlRWUUzdFJkVk1DSHJWQT09IiwibWFjIjoiMjVhYTQ1YjRjYWNhOTc5YWIyYjQwYmNmNzdjYzE0OWFmOWYwYTAzYzFmOTQyMTcwOGYxZGY1MzE0ZTMwMjIzZiIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InMrMWwrWTk1RVIzb1RXa09sYmd0eGc9PSIsInZhbHVlIjoiYVRkYkRDcHlRWUUzdFJkVk1DSHJWQT09IiwibWFjIjoiMjVhYTQ1YjRjYWNhOTc5YWIyYjQwYmNmNzdjYzE0OWFmOWYwYTAzYzFmOTQyMTcwOGYxZGY1MzE0ZTMwMjIzZiIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ilg3TnhCN2VrOUJST2VxUE1jQXBjeVE9PSIsInZhbHVlIjoiLzJuRVY2WVZoRHpPYnEwVjVPb2NqUT09IiwibWFjIjoiYzZhNzYxMzc1NTllYmE2NzRhOGNiZDllYWE1MmI5MWNiNWM1ZTMxZjVhOTRmYWY2NDlhMmUyMTlmOTNkMjIzYSIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -108,7 +109,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -130,7 +131,7 @@
    "url": "https://www.allergy.or.kr/board/treatment/view/6890?gubun=1",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -185,7 +186,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -209,12 +210,12 @@
    "lang": "ko",
    "attachments": [
     {
-     "name": "eyJpdiI6Imh4cVo4R3gvSTRRS0VxRDNKU0EwU1E9PSIsInZhbHVlIjoicHNCZm1NUFc4d1lQdXRzQWhaWS81UT09IiwibWFjIjoiZDNiMTlkYmI1Njc2NGI2ZjczNWIzZGM5ZGU4MTIxOTZmOWU3YWYzMDI2MDhmMDg0M2JlODhjOWUxODMzNmM4YiIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Imh4cVo4R3gvSTRRS0VxRDNKU0EwU1E9PSIsInZhbHVlIjoicHNCZm1NUFc4d1lQdXRzQWhaWS81UT09IiwibWFjIjoiZDNiMTlkYmI1Njc2NGI2ZjczNWIzZGM5ZGU4MTIxOTZmOWU3YWYzMDI2MDhmMDg0M2JlODhjOWUxODMzNmM4YiIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6ImpMOEZSZWFXQU0wMEpOSno0N2Rvb1E9PSIsInZhbHVlIjoiZ0plNFVFd0luOGk0WFNPMEZBN2hSQT09IiwibWFjIjoiYjI1NTNiOGIzZTA2NmVjN2Q2ZDcxNjA0N2FmMjA0Njk2ZTc3MGUzMTVhNGZjOTk1YTc4YjJiZDY4ZjJmZWRmMSIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImpMOEZSZWFXQU0wMEpOSno0N2Rvb1E9PSIsInZhbHVlIjoiZ0plNFVFd0luOGk0WFNPMEZBN2hSQT09IiwibWFjIjoiYjI1NTNiOGIzZTA2NmVjN2Q2ZDcxNjA0N2FmMjA0Njk2ZTc3MGUzMTVhNGZjOTk1YTc4YjJiZDY4ZjJmZWRmMSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -248,7 +249,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjZXZGsvSGNlZFpMQ0lwTldqa05aVEE9PSIsInZhbHVlIjoicVVOQjhmeGppZXVFa0U0RWh6RFQyUT09IiwibWFjIjoiMGUwODlmMjUwM2NlNmY5MWM2NjdjZTFkMDU5ZWM1MDk2ZDk5NzQ1NTBlM2IxNzIxNWNkMmZiOWM2ODZiNzAzYSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IklySTQyUGlzenppbEQxdy9jMVl0Q3c9PSIsInZhbHVlIjoiaGV0Y0g0UmdESXpCa2VmQnRDODJydz09IiwibWFjIjoiMWQyZWY2OTc2YTI1M2MwNDM0NTlkZWZjMDJkMzIzZGMwZjk1NWNiZjcwZGFjNWRiMTlmZTRmOTk2YmMxMjk4ZCIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Inl2cXM4WGlWUC85WGtnOXNsbkkveUE9PSIsInZhbHVlIjoic05BeFc5QWI3UmF5WFpyTUFSWUhVUT09IiwibWFjIjoiYjMyMWYwMDdkMjEyNjRmYzJlMGQxNDljMjczZjU3OTA2NDUxYjFjYTM0MTIwMzIxN2UzY2QzMDNkY2FlYWU1MSIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Imh4cVo4R3gvSTRRS0VxRDNKU0EwU1E9PSIsInZhbHVlIjoicHNCZm1NUFc4d1lQdXRzQWhaWS81UT09IiwibWFjIjoiZDNiMTlkYmI1Njc2NGI2ZjczNWIzZGM5ZGU4MTIxOTZmOWU3YWYzMDI2MDhmMDg0M2JlODhjOWUxODMzNmM4YiIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Imh4cVo4R3gvSTRRS0VxRDNKU0EwU1E9PSIsInZhbHVlIjoicHNCZm1NUFc4d1lQdXRzQWhaWS81UT09IiwibWFjIjoiZDNiMTlkYmI1Njc2NGI2ZjczNWIzZGM5ZGU4MTIxOTZmOWU3YWYzMDI2MDhmMDg0M2JlODhjOWUxODMzNmM4YiIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImpMOEZSZWFXQU0wMEpOSno0N2Rvb1E9PSIsInZhbHVlIjoiZ0plNFVFd0luOGk0WFNPMEZBN2hSQT09IiwibWFjIjoiYjI1NTNiOGIzZTA2NmVjN2Q2ZDcxNjA0N2FmMjA0Njk2ZTc3MGUzMTVhNGZjOTk1YTc4YjJiZDY4ZjJmZWRmMSIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -264,12 +266,12 @@
    "lang": "ko",
    "attachments": [
     {
-     "name": "eyJpdiI6IndNSlNUdE9UUzZsbnFFY2gwaHNiTXc9PSIsInZhbHVlIjoiMytXNWJpbTVCV0pnb1ZMV3hCS09sZz09IiwibWFjIjoiODA5NTM4NGZhYTY2MzA1NmIzNjVlN2MzYjNjOWEwOGU5Nzc3Njc2MDE1NjlkMjdhYTExNWRkMjY4NTllMmU4OSIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IndNSlNUdE9UUzZsbnFFY2gwaHNiTXc9PSIsInZhbHVlIjoiMytXNWJpbTVCV0pnb1ZMV3hCS09sZz09IiwibWFjIjoiODA5NTM4NGZhYTY2MzA1NmIzNjVlN2MzYjNjOWEwOGU5Nzc3Njc2MDE1NjlkMjdhYTExNWRkMjY4NTllMmU4OSIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6ImJUeE15Q3ZINHlZU1NWL2pxQzFjYXc9PSIsInZhbHVlIjoibkRJa3BvaDRLNjVwdE1hWFFoYjlLQT09IiwibWFjIjoiODQ1OWVjZTNiMjA0ZDc1ZmFjMThkYzczZWY2MzM4ODM5NGMwZjExZjk4M2M0MDRlYzE4YjgxYzBjZThmYmFiMyIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImJUeE15Q3ZINHlZU1NWL2pxQzFjYXc9PSIsInZhbHVlIjoibkRJa3BvaDRLNjVwdE1hWFFoYjlLQT09IiwibWFjIjoiODQ1OWVjZTNiMjA0ZDc1ZmFjMThkYzczZWY2MzM4ODM5NGMwZjExZjk4M2M0MDRlYzE4YjgxYzBjZThmYmFiMyIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -303,7 +305,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkNwWkFKbVFsRVYzeXkrTTFFNXJjblE9PSIsInZhbHVlIjoiWHd0NEdpUStyc3ljOWpMS0YrdE0zQT09IiwibWFjIjoiZmIzODk5ZGU3MmE1MDFjNWZmMGNjMzEwNWFhOTA3YWEzMjRiNGQ5NTM0NjRlYTUyNWVkMTk2Nzc3MTI5YzU5YyIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkZ4YWlwamNmRjRlbmdtVTBrS01PWGc9PSIsInZhbHVlIjoiTGpKcGVaOXRvQ0pLNDNpK1FDd0JvQT09IiwibWFjIjoiNzY5MDkyMjlmNWE2OWI4YTViY2VkNmRhMWEwMDRmMzJkNjhkOWIwZTkxYzk1ODIyNWM4YmZlZTc2ODE5YTdhYiIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InF1SzNqcjQraGh2SDRKaUN3Z04valE9PSIsInZhbHVlIjoiV2V6MzIxQ3JJaWVEYUlTeS9oK2NXdz09IiwibWFjIjoiMjE4OTE3MGZiYjE1YzI2MjY2OTAyYTRiMTA1YWE0NWQyMmU2NGQ3NDFhNDkwMzgyYjJmMWE3NzQ1ZDY5ODdhOCIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IndNSlNUdE9UUzZsbnFFY2gwaHNiTXc9PSIsInZhbHVlIjoiMytXNWJpbTVCV0pnb1ZMV3hCS09sZz09IiwibWFjIjoiODA5NTM4NGZhYTY2MzA1NmIzNjVlN2MzYjNjOWEwOGU5Nzc3Njc2MDE1NjlkMjdhYTExNWRkMjY4NTllMmU4OSIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IndNSlNUdE9UUzZsbnFFY2gwaHNiTXc9PSIsInZhbHVlIjoiMytXNWJpbTVCV0pnb1ZMV3hCS09sZz09IiwibWFjIjoiODA5NTM4NGZhYTY2MzA1NmIzNjVlN2MzYjNjOWEwOGU5Nzc3Njc2MDE1NjlkMjdhYTExNWRkMjY4NTllMmU4OSIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImJUeE15Q3ZINHlZU1NWL2pxQzFjYXc9PSIsInZhbHVlIjoibkRJa3BvaDRLNjVwdE1hWFFoYjlLQT09IiwibWFjIjoiODQ1OWVjZTNiMjA0ZDc1ZmFjMThkYzczZWY2MzM4ODM5NGMwZjExZjk4M2M0MDRlYzE4YjgxYzBjZThmYmFiMyIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -461,12 +464,12 @@
    ],
    "attachments": [
     {
-     "name": "eyJpdiI6Im5ob0tHT3gzekxuNkZ5eTY5bk1NeEE9PSIsInZhbHVlIjoiTU90MHF5UlgzYXpvYVdidzFyNTd0UT09IiwibWFjIjoiNmIyMTEzZmNjOTEyNTllODg1ODU2Mjk0OWQ5NWM2MmM1NWUxOTE0OTYzOTdlOTY2NmYwZjMzMWI0ODFkZWExOCIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Im5ob0tHT3gzekxuNkZ5eTY5bk1NeEE9PSIsInZhbHVlIjoiTU90MHF5UlgzYXpvYVdidzFyNTd0UT09IiwibWFjIjoiNmIyMTEzZmNjOTEyNTllODg1ODU2Mjk0OWQ5NWM2MmM1NWUxOTE0OTYzOTdlOTY2NmYwZjMzMWI0ODFkZWExOCIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6ImZFRFdUOUxScjNQM2l2aHlabXZKZnc9PSIsInZhbHVlIjoicDREdFRSaWp3bWNyaGhrSFBWS24zZz09IiwibWFjIjoiYjc0OGM0OTA2YjlmYzIzNDk1Zjc1NDU4OTYyNDBhZDcyNTk4ZWI3YmYxNDc3OWQ5MDMyOGU2YTI3ZjY1Y2ZhYyIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImZFRFdUOUxScjNQM2l2aHlabXZKZnc9PSIsInZhbHVlIjoicDREdFRSaWp3bWNyaGhrSFBWS24zZz09IiwibWFjIjoiYjc0OGM0OTA2YjlmYzIzNDk1Zjc1NDU4OTYyNDBhZDcyNTk4ZWI3YmYxNDc3OWQ5MDMyOGU2YTI3ZjY1Y2ZhYyIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -493,7 +496,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InNXOFc0WUtYM25JMXNnQ01ZTUJqMkE9PSIsInZhbHVlIjoiMFJ1VVFCK0JQMWpQTEwzN1VtNDVaQT09IiwibWFjIjoiMTNhYTNkMjU5YTQwZDQ1OWFhM2E5YjljM2VmMGFhOWYzMzhkMWVhMGFmOTM3YzQxYTg4YjIwODJhM2I2N2YyOCIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ijk1SktvakhBaUo5cDZDY3I4eTlGR0E9PSIsInZhbHVlIjoiSDJwV2dWN3hMZVNUaTMzZWNsaERiUT09IiwibWFjIjoiNjEyMGEyZGRkMjg0OTUxZDE3NzY3YTEwYzM5OWQxNzU5Y2NkMDJlYzBiZmE1MzExNmNmNjU2NmJlZTljNmU5ZSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImFZL29PaG1DK0grV25oczlkdzNTRFE9PSIsInZhbHVlIjoiR1VKQ2NyTCtDL0NQMlVNUFhVOFIydz09IiwibWFjIjoiZTJhMDljYmI5MTM3OTUyZTM5ZTNhNWM3YjVlYjY0ZjI3YTc2NGI2NmYzOWJhNjExMDY4MTFkZDNlOTZmM2M0ZiIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Im5ob0tHT3gzekxuNkZ5eTY5bk1NeEE9PSIsInZhbHVlIjoiTU90MHF5UlgzYXpvYVdidzFyNTd0UT09IiwibWFjIjoiNmIyMTEzZmNjOTEyNTllODg1ODU2Mjk0OWQ5NWM2MmM1NWUxOTE0OTYzOTdlOTY2NmYwZjMzMWI0ODFkZWExOCIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Im5ob0tHT3gzekxuNkZ5eTY5bk1NeEE9PSIsInZhbHVlIjoiTU90MHF5UlgzYXpvYVdidzFyNTd0UT09IiwibWFjIjoiNmIyMTEzZmNjOTEyNTllODg1ODU2Mjk0OWQ5NWM2MmM1NWUxOTE0OTYzOTdlOTY2NmYwZjMzMWI0ODFkZWExOCIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImZFRFdUOUxScjNQM2l2aHlabXZKZnc9PSIsInZhbHVlIjoicDREdFRSaWp3bWNyaGhrSFBWS24zZz09IiwibWFjIjoiYjc0OGM0OTA2YjlmYzIzNDk1Zjc1NDU4OTYyNDBhZDcyNTk4ZWI3YmYxNDc3OWQ5MDMyOGU2YTI3ZjY1Y2ZhYyIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -509,12 +513,12 @@
    "lang": "ko",
    "attachments": [
     {
-     "name": "eyJpdiI6IlA5YWQzZHk3Uk1yMFJGc3BHajZmN1E9PSIsInZhbHVlIjoiMjE4aHNXdG5SQ1NBSDVnczlNdE5CUT09IiwibWFjIjoiNWE3MDUxNTRmOTEzNTUwNzMxZTBjOWU0OGYwOTg2ZTg5YWI4MTZiZjA5ZDVhYjVjZTAwYWIxZDQ4ZWU5ODZmZiIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlA5YWQzZHk3Uk1yMFJGc3BHajZmN1E9PSIsInZhbHVlIjoiMjE4aHNXdG5SQ1NBSDVnczlNdE5CUT09IiwibWFjIjoiNWE3MDUxNTRmOTEzNTUwNzMxZTBjOWU0OGYwOTg2ZTg5YWI4MTZiZjA5ZDVhYjVjZTAwYWIxZDQ4ZWU5ODZmZiIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6Ik1KMG9JQ2toSHBERzJVNVNpODJsQUE9PSIsInZhbHVlIjoiQmxvWngwSUFLNUNpbG1TOG1LQXlkZz09IiwibWFjIjoiMGE5NjJiNGEyOTVlZjdlNzZmZWI1YTBkNGZkYWY5ZDVmMTgzY2YwMGY2YThhYzQ0NmIyY2ZkNzhlYzhlMjkzYyIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ik1KMG9JQ2toSHBERzJVNVNpODJsQUE9PSIsInZhbHVlIjoiQmxvWngwSUFLNUNpbG1TOG1LQXlkZz09IiwibWFjIjoiMGE5NjJiNGEyOTVlZjdlNzZmZWI1YTBkNGZkYWY5ZDVmMTgzY2YwMGY2YThhYzQ0NmIyY2ZkNzhlYzhlMjkzYyIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -548,7 +552,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjJBa2VydzFYOCs1UzRYc0llOGVqVGc9PSIsInZhbHVlIjoienpybXpSdmxwc1FNbGxLNll1T0F4dz09IiwibWFjIjoiMjZjYzZjYTg4MjVjN2QzYmViODQ2MDYyZjU5MDljMzc0YWQwNGQyZjk3MjU1MGVjYTJhNzA2YWYwNDI0YzU4MSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ill6M2lDWGpFdGlINnFXZmxkeS9ha1E9PSIsInZhbHVlIjoiSGVBMW9UTVVnVkpWSi9nTE9tMXVEZz09IiwibWFjIjoiZjI1MzViZGMzZDdlNDc2NWIzOWFlNWUzNjYyZTY2ZGUwN2NmMDA0MjA1ZGYzNDJiOTcyYzJlYTYwNTMwYmMyMiIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjV3VENCKzkrdUxINllUV2tFZlcwWWc9PSIsInZhbHVlIjoiWmRYZG02Lzd0ZDZlWmVBT09WSEt1QT09IiwibWFjIjoiYTFhYjljNDBiYmQxOTJiOTIyM2FjZTlmN2RlYmQ4YzA0M2MyNjA3NGU3ZjkwN2Y1NmI3NTQ0YzUxMjQxMmY2ZCIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlA5YWQzZHk3Uk1yMFJGc3BHajZmN1E9PSIsInZhbHVlIjoiMjE4aHNXdG5SQ1NBSDVnczlNdE5CUT09IiwibWFjIjoiNWE3MDUxNTRmOTEzNTUwNzMxZTBjOWU0OGYwOTg2ZTg5YWI4MTZiZjA5ZDVhYjVjZTAwYWIxZDQ4ZWU5ODZmZiIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlA5YWQzZHk3Uk1yMFJGc3BHajZmN1E9PSIsInZhbHVlIjoiMjE4aHNXdG5SQ1NBSDVnczlNdE5CUT09IiwibWFjIjoiNWE3MDUxNTRmOTEzNTUwNzMxZTBjOWU0OGYwOTg2ZTg5YWI4MTZiZjA5ZDVhYjVjZTAwYWIxZDQ4ZWU5ODZmZiIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ik1KMG9JQ2toSHBERzJVNVNpODJsQUE9PSIsInZhbHVlIjoiQmxvWngwSUFLNUNpbG1TOG1LQXlkZz09IiwibWFjIjoiMGE5NjJiNGEyOTVlZjdlNzZmZWI1YTBkNGZkYWY5ZDVmMTgzY2YwMGY2YThhYzQ0NmIyY2ZkNzhlYzhlMjkzYyIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -604,12 +609,12 @@
    ],
    "attachments": [
     {
-     "name": "eyJpdiI6IkVLNVUva05rMUVnQ3A1UDRBWStQd3c9PSIsInZhbHVlIjoieFNlSXRGeVd2V2oxVVVJeUY4djNsQT09IiwibWFjIjoiNTQ4ZDk2M2JiOGY5OTU0Y2FlOTNkMTM3OTVmMWI4NjVmZDYzZmJhMTQ2ZjUyZmJkOGIyOWRmYjRiZTRiZTkxMyIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkVLNVUva05rMUVnQ3A1UDRBWStQd3c9PSIsInZhbHVlIjoieFNlSXRGeVd2V2oxVVVJeUY4djNsQT09IiwibWFjIjoiNTQ4ZDk2M2JiOGY5OTU0Y2FlOTNkMTM3OTVmMWI4NjVmZDYzZmJhMTQ2ZjUyZmJkOGIyOWRmYjRiZTRiZTkxMyIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6IlpLczY2STBNSEJWalFpV0lnN2VkUUE9PSIsInZhbHVlIjoiQ3VMMjBhSWp4QjN5eWlLaWFqejZuUT09IiwibWFjIjoiYjZmZjQ4OTBkNDFlYWI0NGMzOWJkYTY0N2NhN2E0YjllNWMyZmYwNTJhY2IyZjBjNTM2YTI3YmNlNGMyOThkMiIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlpLczY2STBNSEJWalFpV0lnN2VkUUE9PSIsInZhbHVlIjoiQ3VMMjBhSWp4QjN5eWlLaWFqejZuUT09IiwibWFjIjoiYjZmZjQ4OTBkNDFlYWI0NGMzOWJkYTY0N2NhN2E0YjllNWMyZmYwNTJhY2IyZjBjNTM2YTI3YmNlNGMyOThkMiIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -643,7 +648,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ikc2VDIvZG9zeTJTRmlVdWk0Q0JwYmc9PSIsInZhbHVlIjoidVBkN2c2QWFoUCsyV0s4NWpxajNlUT09IiwibWFjIjoiYjdhMTE5YjE5ODhjZDJiZDUyNGZhYTg5NjZhZjQ1ZDc3NWE2ZTA3YzJlNDY4OTdjZWUwZTUyZGQyYzQ1N2JkZiIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkE4SlFtNHlnRi9KaXRuemVrZ0VBTEE9PSIsInZhbHVlIjoiT0tXZ20ydWg2OXd2ZzI5ZSsrUTFtZz09IiwibWFjIjoiN2JkMTMyY2RjMmI3MWU2ZTQyZWI0ZTAxOGM0ZDMzNWU2YzdmYWJmNjA5MTRlMDFmMmE0M2U2NjExMDE3MDlhMiIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InBTaHRZMDFqejdvTTFCMVpDLy9INVE9PSIsInZhbHVlIjoiNFlVNmprTktiaHFkSjlFV0liOWNBdz09IiwibWFjIjoiN2VkODk3ZDRlZDgyNzRkNjdhNDk0N2Q1YzJkZjY4ZmE4YjIwYjc5ZDNjZjUwOWE0ZGVmNTgzZWM4MWNlZGZlNyIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkVLNVUva05rMUVnQ3A1UDRBWStQd3c9PSIsInZhbHVlIjoieFNlSXRGeVd2V2oxVVVJeUY4djNsQT09IiwibWFjIjoiNTQ4ZDk2M2JiOGY5OTU0Y2FlOTNkMTM3OTVmMWI4NjVmZDYzZmJhMTQ2ZjUyZmJkOGIyOWRmYjRiZTRiZTkxMyIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkVLNVUva05rMUVnQ3A1UDRBWStQd3c9PSIsInZhbHVlIjoieFNlSXRGeVd2V2oxVVVJeUY4djNsQT09IiwibWFjIjoiNTQ4ZDk2M2JiOGY5OTU0Y2FlOTNkMTM3OTVmMWI4NjVmZDYzZmJhMTQ2ZjUyZmJkOGIyOWRmYjRiZTRiZTkxMyIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlpLczY2STBNSEJWalFpV0lnN2VkUUE9PSIsInZhbHVlIjoiQ3VMMjBhSWp4QjN5eWlLaWFqejZuUT09IiwibWFjIjoiYjZmZjQ4OTBkNDFlYWI0NGMzOWJkYTY0N2NhN2E0YjllNWMyZmYwNTJhY2IyZjBjNTM2YTI3YmNlNGMyOThkMiIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -659,12 +665,12 @@
    "lang": "ko",
    "attachments": [
     {
-     "name": "eyJpdiI6IitKRHNxT3JqZXpYNlRxUWNxZzZLbUE9PSIsInZhbHVlIjoiQ25qY1V4TXZEUzFlTGt3QmxxVUNiZz09IiwibWFjIjoiZTY4MTgzOWQ1NmQwOGNhZGRkMDZjN2U0OGZkMzVlMGMxMGUwZDQyZDc2NTBhNGU1MjU2NGQ3MWZlOWYyOTk1NyIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IitKRHNxT3JqZXpYNlRxUWNxZzZLbUE9PSIsInZhbHVlIjoiQ25qY1V4TXZEUzFlTGt3QmxxVUNiZz09IiwibWFjIjoiZTY4MTgzOWQ1NmQwOGNhZGRkMDZjN2U0OGZkMzVlMGMxMGUwZDQyZDc2NTBhNGU1MjU2NGQ3MWZlOWYyOTk1NyIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6Ikg2aGNsYVozTzdUd25hdGRKWGhKZFE9PSIsInZhbHVlIjoiVXlUclN2dUZPc2tNQUc5bXFhbzZndz09IiwibWFjIjoiNzM2OGVlMmZmYTMzZTBhMWU0NWU3ZmU0Mjk5ZjA0NjFkOTNjMTc4YmNlOTQ1NTU4YzU2ZWExZTk4MjMxZjE2OSIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ikg2aGNsYVozTzdUd25hdGRKWGhKZFE9PSIsInZhbHVlIjoiVXlUclN2dUZPc2tNQUc5bXFhbzZndz09IiwibWFjIjoiNzM2OGVlMmZmYTMzZTBhMWU0NWU3ZmU0Mjk5ZjA0NjFkOTNjMTc4YmNlOTQ1NTU4YzU2ZWExZTk4MjMxZjE2OSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -691,7 +697,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkJsZEF6R2dCWjhrWGZJSGpMdFp3b1E9PSIsInZhbHVlIjoidnZMT3hqaElBNWpXRDN3NHpMTDRMZz09IiwibWFjIjoiZGE5MzJhNTNhMjcwN2YzYzQzNjZhNTFiM2EwZTI4ZTdjNzMwZTNlMWJhNjE4MmFhMzgxNDEyMDUwMGMyZTUyYSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InBHRVdUNC9WVFZ3QlpiUWZLemd6RHc9PSIsInZhbHVlIjoiMU9CWWVLbERra1VXZDFSY1pUUlMvdz09IiwibWFjIjoiNmZlYjhmNGI2YWUxYmY3NWVjMzhmMjVmYjYxZjBjYzc1YTUzZWRhOWEwYTE5ZWFlOWU1ZTIzN2RmNzhhMjhmYiIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjdRMTV1QXVrUVRBeGV3WnVpUktCeXc9PSIsInZhbHVlIjoiRkNKOVRVbXhoSkVoaXhsRXpOeDBDUT09IiwibWFjIjoiMDY0YzhlNGI3OTZkMGMzNDA3MmUxNDEwMDYzNzE5ZjE4Y2U4ZmQwMjg3MzJhMDc5Y2ZlZWJmOWQxMzVkYzYzZCIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IitKRHNxT3JqZXpYNlRxUWNxZzZLbUE9PSIsInZhbHVlIjoiQ25qY1V4TXZEUzFlTGt3QmxxVUNiZz09IiwibWFjIjoiZTY4MTgzOWQ1NmQwOGNhZGRkMDZjN2U0OGZkMzVlMGMxMGUwZDQyZDc2NTBhNGU1MjU2NGQ3MWZlOWYyOTk1NyIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IitKRHNxT3JqZXpYNlRxUWNxZzZLbUE9PSIsInZhbHVlIjoiQ25qY1V4TXZEUzFlTGt3QmxxVUNiZz09IiwibWFjIjoiZTY4MTgzOWQ1NmQwOGNhZGRkMDZjN2U0OGZkMzVlMGMxMGUwZDQyZDc2NTBhNGU1MjU2NGQ3MWZlOWYyOTk1NyIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ikg2aGNsYVozTzdUd25hdGRKWGhKZFE9PSIsInZhbHVlIjoiVXlUclN2dUZPc2tNQUc5bXFhbzZndz09IiwibWFjIjoiNzM2OGVlMmZmYTMzZTBhMWU0NWU3ZmU0Mjk5ZjA0NjFkOTNjMTc4YmNlOTQ1NTU4YzU2ZWExZTk4MjMxZjE2OSIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -708,7 +715,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -733,7 +740,7 @@
    "tags": [
     "개정"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -819,7 +826,7 @@
    "tags": [
     "개정"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -878,7 +885,7 @@
    "url": "https://www.allergy.or.kr/board/treatment-dev/view/6899?gubun=2",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -898,7 +905,7 @@
    "url": "https://www.allergy.or.kr/board/treatment-dev/view/6900?gubun=2",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -921,7 +928,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -941,7 +948,7 @@
    "url": "https://www.allergy.or.kr/board/treatment/view/6872?gubun=1",
    "link_resolved": true,
    "lang": "en",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -965,12 +972,12 @@
    "lang": "ko",
    "attachments": [
     {
-     "name": "eyJpdiI6Im1UMWxlK2g0M1ZVSU4vQzFieFQ2Mnc9PSIsInZhbHVlIjoiVkRxN3JrNVhkSVZTRWtYcjFjRm1YQT09IiwibWFjIjoiNWNmMGIxNWM2YWI5MDk2YzM5YWE5NGRjYjc4ZDQxNGQ4OWY5YmQxZTJjMmZkZDQ5NmY2Y2YzZWUxYjM3NTBlMyIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Im1UMWxlK2g0M1ZVSU4vQzFieFQ2Mnc9PSIsInZhbHVlIjoiVkRxN3JrNVhkSVZTRWtYcjFjRm1YQT09IiwibWFjIjoiNWNmMGIxNWM2YWI5MDk2YzM5YWE5NGRjYjc4ZDQxNGQ4OWY5YmQxZTJjMmZkZDQ5NmY2Y2YzZWUxYjM3NTBlMyIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6Ik11a0VrUEVQRE1yU3pQVjRuQVd2Y0E9PSIsInZhbHVlIjoid09xUzFVUHl6WGNoUGxtMnJFY2JqUT09IiwibWFjIjoiNGM4NGIwNGRmNDlmZDI3Y2IwZThhZDA3NWE5MjQ5Y2Q1Y2VjOWY0MTljNDY0ZTM2ODU5OGFkY2U3MGRhYWM0MCIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ik11a0VrUEVQRE1yU3pQVjRuQVd2Y0E9PSIsInZhbHVlIjoid09xUzFVUHl6WGNoUGxtMnJFY2JqUT09IiwibWFjIjoiNGM4NGIwNGRmNDlmZDI3Y2IwZThhZDA3NWE5MjQ5Y2Q1Y2VjOWY0MTljNDY0ZTM2ODU5OGFkY2U3MGRhYWM0MCIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -997,7 +1004,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImRaWm5rVnN6aW1KL05HN04zeklNRVE9PSIsInZhbHVlIjoiTnJtVEpTaVRsdWZxMUg3OWtpcU9rdz09IiwibWFjIjoiMDc5YjFjY2U1YzRlMmIyOWRjZGMyMTc4NDZiYjBkZGMwMGM5NTlkZTY1MjI2OTk1ZTI4NTk3ZWVhZDlkYmVjMiIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlAzOVZ1STE5NGgwMXNVKytQUm02RXc9PSIsInZhbHVlIjoiMlVZVXM3eFJYL2hpcGN1MEQzR1EzZz09IiwibWFjIjoiNzg4NDJjNDAxYmYxMzQ5MDJjNjkwZDgyNDM3ZDY3MmI1OTgyYjU1YTI1MWFjNzkxY2M1M2I1ZTEyNGRkZWIwOSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImtseTBndWswcEZ4eHBveXdwQnVXc0E9PSIsInZhbHVlIjoiOFRzczQxcFNVbnV2aTNiNTUwcjZ2UT09IiwibWFjIjoiN2VjYWE1MmE4YTlhYzRiMGY4MDdmNTY2NmRhYzk3MzEwNzJmNmUzYTg4NTgxNzIzNzI2YWQzNjFkM2RkZTE1NSIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Im1UMWxlK2g0M1ZVSU4vQzFieFQ2Mnc9PSIsInZhbHVlIjoiVkRxN3JrNVhkSVZTRWtYcjFjRm1YQT09IiwibWFjIjoiNWNmMGIxNWM2YWI5MDk2YzM5YWE5NGRjYjc4ZDQxNGQ4OWY5YmQxZTJjMmZkZDQ5NmY2Y2YzZWUxYjM3NTBlMyIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Im1UMWxlK2g0M1ZVSU4vQzFieFQ2Mnc9PSIsInZhbHVlIjoiVkRxN3JrNVhkSVZTRWtYcjFjRm1YQT09IiwibWFjIjoiNWNmMGIxNWM2YWI5MDk2YzM5YWE5NGRjYjc4ZDQxNGQ4OWY5YmQxZTJjMmZkZDQ5NmY2Y2YzZWUxYjM3NTBlMyIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ik11a0VrUEVQRE1yU3pQVjRuQVd2Y0E9PSIsInZhbHVlIjoid09xUzFVUHl6WGNoUGxtMnJFY2JqUT09IiwibWFjIjoiNGM4NGIwNGRmNDlmZDI3Y2IwZThhZDA3NWE5MjQ5Y2Q1Y2VjOWY0MTljNDY0ZTM2ODU5OGFkY2U3MGRhYWM0MCIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -1084,7 +1092,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1106,7 +1114,7 @@
    "url": "https://www.allergy.or.kr/board/treatment/view/6894?gubun=1",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1128,7 +1136,7 @@
    "url": "https://www.allergy.or.kr/board/treatment/view/6893?gubun=1",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1212,7 +1220,7 @@
    "url": "https://www.allergy.or.kr/board/treatment/view/6865?gubun=1",
    "link_resolved": true,
    "lang": "en",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1274,7 +1282,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1338,7 +1346,7 @@
     "합의문",
     "권고·성명"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1384,7 +1392,7 @@
    "url": "https://www.allergy.or.kr/board/treatment-dev/view/6902?gubun=2",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1407,7 +1415,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1430,7 +1438,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1455,7 +1463,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1480,7 +1488,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1501,7 +1509,7 @@
    "url": "https://www.allergy.or.kr/board/treatment/view/6895?gubun=1",
    "link_resolved": true,
    "lang": "en",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1525,12 +1533,12 @@
    "lang": "ko",
    "attachments": [
     {
-     "name": "eyJpdiI6IlN6TjRkWnpsdnk0eHFxcWVEaDNXL1E9PSIsInZhbHVlIjoiZStBMUt1V2pQRWJHWnZDVTNJdG1LUT09IiwibWFjIjoiMTBlMWMwZGM0YThmODI1NDgzYjU0MDk3MTU3YjQ1NDE4NDg1ODIzNmQ4NDE0YTExNGI4MzE4YTFmYTAyMjgxZSIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlN6TjRkWnpsdnk0eHFxcWVEaDNXL1E9PSIsInZhbHVlIjoiZStBMUt1V2pQRWJHWnZDVTNJdG1LUT09IiwibWFjIjoiMTBlMWMwZGM0YThmODI1NDgzYjU0MDk3MTU3YjQ1NDE4NDg1ODIzNmQ4NDE0YTExNGI4MzE4YTFmYTAyMjgxZSIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6IkhoclM1WmliLzZqNmYva3FWa2RhVVE9PSIsInZhbHVlIjoiSFJCRUx6bk12c3pzb3VoRFNsUjZwdz09IiwibWFjIjoiYjY2MGE5ODU1NTNiYjg5ZTU3NGJkYmRhODM2MDhlMTFlODZjYmRmZmE1MjA0N2MyYjA5MWYzNjk2ZjExYTAyNCIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkhoclM1WmliLzZqNmYva3FWa2RhVVE9PSIsInZhbHVlIjoiSFJCRUx6bk12c3pzb3VoRFNsUjZwdz09IiwibWFjIjoiYjY2MGE5ODU1NTNiYjg5ZTU3NGJkYmRhODM2MDhlMTFlODZjYmRmZmE1MjA0N2MyYjA5MWYzNjk2ZjExYTAyNCIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -1564,7 +1572,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IktjK2phYURZRGY0cDZxK20vQ2dGdlE9PSIsInZhbHVlIjoidWZlYnRlS0JWdmdtTmVLNDRiYzJMUT09IiwibWFjIjoiZGFkNTQxY2Y1YTQzY2Y5MWY3NTM1NDIwMmY0OTk0OWI2MTI3NTY3NjBjZTY2NmY2YWQxZGZkODhjMmU3YzkzMCIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6ImQwYnlrem5pOGlnclJNMXNKNkFRM1E9PSIsInZhbHVlIjoibFZ6djhKYmhTZHc4dnFPak5RTkl0UT09IiwibWFjIjoiODdjYjgyOTkzMWNhZjMzMjNiYjc0YmZhMWU0ZTQzMjYyYTFiYWRhODRlOTVkOTQxMjdkOTUxODY4NDc2NzBjYyIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InJmdW1iUks2UFRCZ29IaGZDN0xFV0E9PSIsInZhbHVlIjoidllIYm1CRjZ1Vk1qUGxWQVB5V1pWdz09IiwibWFjIjoiNzUwZGU2M2M4M2I5MDJkYWQ5ZjdhODI4ZGFhMThmYjIxNjEyNjNiNzAyMjU3NjU5ZGU1MTdiOTg0YzQ3MzdlMCIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlN6TjRkWnpsdnk0eHFxcWVEaDNXL1E9PSIsInZhbHVlIjoiZStBMUt1V2pQRWJHWnZDVTNJdG1LUT09IiwibWFjIjoiMTBlMWMwZGM0YThmODI1NDgzYjU0MDk3MTU3YjQ1NDE4NDg1ODIzNmQ4NDE0YTExNGI4MzE4YTFmYTAyMjgxZSIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlN6TjRkWnpsdnk0eHFxcWVEaDNXL1E9PSIsInZhbHVlIjoiZStBMUt1V2pQRWJHWnZDVTNJdG1LUT09IiwibWFjIjoiMTBlMWMwZGM0YThmODI1NDgzYjU0MDk3MTU3YjQ1NDE4NDg1ODIzNmQ4NDE0YTExNGI4MzE4YTFmYTAyMjgxZSIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IkhoclM1WmliLzZqNmYva3FWa2RhVVE9PSIsInZhbHVlIjoiSFJCRUx6bk12c3pzb3VoRFNsUjZwdz09IiwibWFjIjoiYjY2MGE5ODU1NTNiYjg5ZTU3NGJkYmRhODM2MDhlMTFlODZjYmRmZmE1MjA0N2MyYjA5MWYzNjk2ZjExYTAyNCIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -1602,12 +1611,12 @@
    "lang": "ko",
    "attachments": [
     {
-     "name": "eyJpdiI6IjcwUVUzQVlFcWJ0YjFsWDAvVkhteHc9PSIsInZhbHVlIjoicEZYcEJmR2IvRTltamhtOUNYSEVGUT09IiwibWFjIjoiNzAxODRlZjk0ZjZlZWNjZDIwMWZjODJkMzEzZjk5Zjg3NGM0Njk5MGQ1NWJkYzZlZWMyODUwOWM3MDVjMDQ5YSIsInRhZyI6IiJ9",
-     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjcwUVUzQVlFcWJ0YjFsWDAvVkhteHc9PSIsInZhbHVlIjoicEZYcEJmR2IvRTltamhtOUNYSEVGUT09IiwibWFjIjoiNzAxODRlZjk0ZjZlZWNjZDIwMWZjODJkMzEzZjk5Zjg3NGM0Njk5MGQ1NWJkYzZlZWMyODUwOWM3MDVjMDQ5YSIsInRhZyI6IiJ9?field=1",
+     "name": "eyJpdiI6InFYazdZMEtnUXlzVVFQSHRJTTJjY3c9PSIsInZhbHVlIjoibE9kaU9mSGRCb1BwRXFURGc2dThjZz09IiwibWFjIjoiYTI3OGEyNGI5MjRkMDMyZWZiNzlkNDIzNzEzNDhmZjhmNTAzNTY2YTE3YzE4MWM5ZGM0ZjNlY2YzOTlmODRmNiIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InFYazdZMEtnUXlzVVFQSHRJTTJjY3c9PSIsInZhbHVlIjoibE9kaU9mSGRCb1BwRXFURGc2dThjZz09IiwibWFjIjoiYTI3OGEyNGI5MjRkMDMyZWZiNzlkNDIzNzEzNDhmZjhmNTAzNTY2YTE3YzE4MWM5ZGM0ZjNlY2YzOTlmODRmNiIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020-02-01",
    "date_precision": "day",
@@ -1641,7 +1650,8 @@
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Im5yUXA2QTJOZURkOEo2cTdqUHFQWmc9PSIsInZhbHVlIjoiWFlLNlRWdmlrNDZKSjF2aWdBV3pDUT09IiwibWFjIjoiNWI4YzY2ZjIzZGQxNzg2ZTVjYThhMjcxZjIyNzZjOGU0YWNjYjNhMDEwNjBkMTlmNmI5YzQ3ZmQ1YWE2OWYyOSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6Ik81NG4zQndPYUdSZlFWb2szcjVqTGc9PSIsInZhbHVlIjoiUDh6WWNST2tmZDFUbU5kb0xRVUFGZz09IiwibWFjIjoiMzk1NTIxNDQ5NDVlYzE5OWQ2Y2ZiN2Y0Y2U2YjY4YzhkOTgxOTYxMDQ4OTdiZDU3NjBlMzE2OTJlMjA2NTViYSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IlpzVjMrNFVJRjk5c2YzUk5hRFRVRmc9PSIsInZhbHVlIjoiRFFobzBzNkFoNmtXaE5GRGNJdmJkdz09IiwibWFjIjoiZjlmZjAwYTY0NjA5YjQ2YmVmZmNlOWU5NmFjMmViZTJkNjI1OWIxZTk1ZjIxYWViZTBiOTZkNjkxY2JhMWE1ZiIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjcwUVUzQVlFcWJ0YjFsWDAvVkhteHc9PSIsInZhbHVlIjoicEZYcEJmR2IvRTltamhtOUNYSEVGUT09IiwibWFjIjoiNzAxODRlZjk0ZjZlZWNjZDIwMWZjODJkMzEzZjk5Zjg3NGM0Njk5MGQ1NWJkYzZlZWMyODUwOWM3MDVjMDQ5YSIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjcwUVUzQVlFcWJ0YjFsWDAvVkhteHc9PSIsInZhbHVlIjoicEZYcEJmR2IvRTltamhtOUNYSEVGUT09IiwibWFjIjoiNzAxODRlZjk0ZjZlZWNjZDIwMWZjODJkMzEzZjk5Zjg3NGM0Njk5MGQ1NWJkYzZlZWMyODUwOWM3MDVjMDQ5YSIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6InFYazdZMEtnUXlzVVFQSHRJTTJjY3c9PSIsInZhbHVlIjoibE9kaU9mSGRCb1BwRXFURGc2dThjZz09IiwibWFjIjoiYTI3OGEyNGI5MjRkMDMyZWZiNzlkNDIzNzEzNDhmZjhmNTAzNTY2YTE3YzE4MWM5ZGM0ZjNlY2YzOTlmODRmNiIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -1710,7 +1720,7 @@
    "tags": [
     "합의문"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1769,7 +1779,7 @@
    "url": "https://www.allergy.or.kr/board/treatment/view/6873?gubun=1",
    "link_resolved": true,
    "lang": "en",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [],
    "date": "2020-02-01",
@@ -1779,6 +1789,43 @@
    "detail_v": 2,
    "pub_year": "2020",
    "doi": "https://doi.org/10.4168/aair.2020.12.4.563"
+  },
+  {
+   "id": "e1575c8d0b555207",
+   "first_seen": "2026-12-10",
+   "access": "public",
+   "society": "kaaaci",
+   "board": "https://www.allergy.or.kr/board/treatment?gubun=1",
+   "board_name": "진료지침",
+   "title": "중증천식 교육자료",
+   "url": "https://www.allergy.or.kr/board/treatment/view/7994?gubun=1",
+   "link_resolved": true,
+   "lang": "ko",
+   "attachments": [
+    {
+     "name": "eyJpdiI6IjhKTWJBaDZUcC9hZzVEUHlyK2lVMnc9PSIsInZhbHVlIjoiVzVBdEsyVVZtaTNndnppK0FVN1VHZz09IiwibWFjIjoiZTE5ZTQzNWQwMWFlYThkYzJiMjkwNTJmYzQwODEzMjMwNzJlYjc3MDA5N2UwZTE5NTY2MDcyODdjYzU0ZDAyNCIsInRhZyI6IiJ9",
+     "url": "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjhKTWJBaDZUcC9hZzVEUHlyK2lVMnc9PSIsInZhbHVlIjoiVzVBdEsyVVZtaTNndnppK0FVN1VHZz09IiwibWFjIjoiZTE5ZTQzNWQwMWFlYThkYzJiMjkwNTJmYzQwODEzMjMwNzJlYjc3MDA5N2UwZTE5NTY2MDcyODdjYzU0ZDAyNCIsInRhZyI6IiJ9?field=1",
+     "kind": "file"
+    }
+   ],
+   "date": "2020-02-01",
+   "date_precision": "day",
+   "date_source": "detail",
+   "last_seen": "2026-12-10",
+   "backfill": false,
+   "checked": "2026-12-10",
+   "detail_v": 2,
+   "pub_year": "2026",
+   "file_checked": "2026-12-10",
+   "file_checked_v": 4,
+   "file_date": [
+    "2026-11-16",
+    "day",
+    "file-pdf"
+   ],
+   "file_kinds": {
+    "https://www.allergy.or.kr/common/fileDownload/only/board/eyJpdiI6IjhKTWJBaDZUcC9hZzVEUHlyK2lVMnc9PSIsInZhbHVlIjoiVzVBdEsyVVZtaTNndnppK0FVN1VHZz09IiwibWFjIjoiZTE5ZTQzNWQwMWFlYThkYzJiMjkwNTJmYzQwODEzMjMwNzJlYjc3MDA5N2UwZTE5NTY2MDcyODdjYzU0ZDAyNCIsInRhZyI6IiJ9?field=1": "pdf"
+   }
   },
   {
    "id": "10e10df9807c51e9",
@@ -1798,7 +1845,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -1826,7 +1873,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -1854,7 +1901,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -1882,7 +1929,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -1910,7 +1957,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -1938,7 +1985,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -1967,7 +2014,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2001,7 +2048,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2032,7 +2079,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2063,7 +2110,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2094,7 +2141,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2125,7 +2172,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2154,7 +2201,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2188,7 +2235,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2219,7 +2266,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2250,7 +2297,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "detail_v": 2,
@@ -2279,7 +2326,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020",
    "date_precision": "year",
@@ -2308,7 +2355,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2021",
    "date_precision": "year",
@@ -2336,7 +2383,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2015",
    "date_precision": "year",
@@ -2364,7 +2411,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2015",
    "date_precision": "year",
@@ -2389,7 +2436,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": false,
    "checked": "2026-11-18",
    "detail_v": 2,
@@ -2415,7 +2462,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": false,
    "checked": "2026-11-18",
    "detail_v": 2,
@@ -2465,7 +2512,7 @@
    "date": "2024-06-27",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2499,7 +2546,7 @@
    "date": "2022-12-27",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2527,7 +2574,7 @@
    "date": "2017-11-27",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2561,7 +2608,7 @@
    "date": "2019-06-26",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2607,7 +2654,7 @@
    "date": "2026-06-11",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2673,7 +2720,7 @@
    "date": "2016-02-02",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2729,7 +2776,7 @@
    "date": "2021-05-14",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2835,7 +2882,7 @@
    "url": "https://www.kasl.org/bbs/?number=2160&mode=view&code=guide&keyfield=&keyword=&category=&gubun=&orderfield=",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2866,7 +2913,7 @@
    "date": "2025-05-28",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -2922,7 +2969,7 @@
    "date": "2018-11-27",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3000,7 +3047,7 @@
    "date": "2026-07-13",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3056,7 +3103,7 @@
    "url": "https://www.kasl.org/bbs/?number=3159&mode=view&code=guide&keyfield=&keyword=&category=&gubun=&orderfield=",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "attachments": [
     {
@@ -3116,7 +3163,7 @@
    "date": "2017-11-27",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3144,7 +3191,7 @@
    "date": "2022-06-30",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3172,7 +3219,7 @@
    "date": "2026-07-13",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3231,7 +3278,7 @@
    "date": "2016-02-02",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3265,7 +3312,7 @@
    "date": "2026-06-13",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3299,7 +3346,7 @@
    "date": "2022-07-13",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3350,7 +3397,7 @@
    "date": "2025-05-28",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -3381,7 +3428,7 @@
    "date": "2026-11-23",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": false,
    "checked": "2026-11-24",
    "detail_v": 2,
@@ -3441,11 +3488,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IktLZzJUNVA1cmFEaGxlR2N0RERNaWc9PSIsInZhbHVlIjoia1ZQam05WUpkdGE4c1pzMjRUeWRPQT09IiwibWFjIjoiZGM4MmVhZjBjY2M3N2M5NTE4MTA2MWY0MGE2NDc0N2MwMWM0MGM5MjI3NWE3NDJlODMzNTYwOTg1YzY2ZGMxNiIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IldNRWVyU3F4UUZtSTI5MlBOV3JoQ1E9PSIsInZhbHVlIjoiQjM3SzNXWEpBc3pjY09scXBYVkZ6dz09IiwibWFjIjoiZGY5NWEyZTExNjI3M2VjNTgyMTgwZjdkZjVjMzI2M2VlNjY1ZTllMjFmOWNjYThiNjEzYWE4MWYzMmVlOWZjNiIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3471,7 +3518,8 @@
     "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6InljUFkyaGRJUC9TVUhpVHg5VVkvZVE9PSIsInZhbHVlIjoiZEJNZkxJRlE4cC9EaGRHWE12TFkrQT09IiwibWFjIjoiMzRiZmY1NjhlNjhlMTAxNjgzZjQ4MDAzNmM2YWI2MDRjOTU0MWJmNGQ1NDE5NTU2YWY4ZWE4ODg3Y2EwZTE4YiIsInRhZyI6IiJ9?field=1": "pdf",
     "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6Im1aMHFmbERtL2xhVXRDb09yL0tzUUE9PSIsInZhbHVlIjoiUDM3K1pLcEphRFN0QVZTeEF2UkQwUT09IiwibWFjIjoiMDQ3ZGEzYTA5OTRmODZjNGU1OTVkYzBiZjJlYzRjYzg1OTBlZDA2YWUzZmQwZDdhY2M5N2QxNDZmMGUwZTBmYSIsInRhZyI6IiJ9?field=1": "pdf",
     "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjBZS1Rlc3VTd0VRZnQxb1l6Z1RlcUE9PSIsInZhbHVlIjoiQkJBSUk1TXhVMHh2TklIYXFvMG5Kdz09IiwibWFjIjoiYWU0N2U4MTYzM2RhMjI5ZjAyYTkzNTBiNTlmMDM0MDRiMjNhNzAzMzg0MzAxNjlhNWYzYWVkODk5YTc1NWE2ZSIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IktLZzJUNVA1cmFEaGxlR2N0RERNaWc9PSIsInZhbHVlIjoia1ZQam05WUpkdGE4c1pzMjRUeWRPQT09IiwibWFjIjoiZGM4MmVhZjBjY2M3N2M5NTE4MTA2MWY0MGE2NDc0N2MwMWM0MGM5MjI3NWE3NDJlODMzNTYwOTg1YzY2ZGMxNiIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IktLZzJUNVA1cmFEaGxlR2N0RERNaWc9PSIsInZhbHVlIjoia1ZQam05WUpkdGE4c1pzMjRUeWRPQT09IiwibWFjIjoiZGM4MmVhZjBjY2M3N2M5NTE4MTA2MWY0MGE2NDc0N2MwMWM0MGM5MjI3NWE3NDJlODMzNTYwOTg1YzY2ZGMxNiIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IldNRWVyU3F4UUZtSTI5MlBOV3JoQ1E9PSIsInZhbHVlIjoiQjM3SzNXWEpBc3pjY09scXBYVkZ6dz09IiwibWFjIjoiZGY5NWEyZTExNjI3M2VjNTgyMTgwZjdkZjVjMzI2M2VlNjY1ZTllMjFmOWNjYThiNjEzYWE4MWYzMmVlOWZjNiIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -3488,11 +3536,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IklYajUzK25XNHI0Z0puelE4Ynl6Znc9PSIsInZhbHVlIjoiS2RWNktMY3hhT3U1cUhmWC9VYUx1Zz09IiwibWFjIjoiYjc3ZjlkYmJiN2UyODA3ZGU4MTk0Yjk2NDgwZjMzNjUzNTM1YTgzMjI0MWUzODRlZDcwYmQ1YTY1MDY5YmNkMCIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlI3dlNJS0t4bWlRaGVPSmZWdTRxelE9PSIsInZhbHVlIjoiZkxVRXl0a2tEV3Y1STcyMU5ZeFU5Zz09IiwibWFjIjoiZmJjNWQxNGFhOGVjMmNhMWE5ZGNmYTNkNGNiMzUxNWY4YjNiMmQxMmMyMzJkYTg1NmM1NGU3YjdhYjgxYjIxZiIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3518,7 +3566,8 @@
     "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjBRcUlyMWlyWklOVHhBNzcwVW5BRFE9PSIsInZhbHVlIjoiTHJudVUrOTdOb29selZTeGxLR29Mdz09IiwibWFjIjoiM2YyNWVlZTY5ZjQ5MDZkNjZjZDBmMGViMGNmOWI1MzE5NzY0YjRhMzAyZjBkZmU5MWRlODMyOTk3YjdiZWY0NyIsInRhZyI6IiJ9?field=1": "pdf",
     "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6ImhpSFdwZzY4Y2s5clZTVlUyaEg1cHc9PSIsInZhbHVlIjoiRC93SUdlZm9rTDNpZ2RCQ2NYekFvQT09IiwibWFjIjoiZjdjNWZkZDFjNDIyMmRhZjUyOWZhZmY4NGFjMmQwOWYwMTA1ZTEzYTI0ZDlkYzcyZjM3NjYzYmIwMjc0MWEyNyIsInRhZyI6IiJ9?field=1": "pdf",
     "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6Im1DLzltUWl3d2ZxQnMvbHV3d1lPU0E9PSIsInZhbHVlIjoiM3QrbW5ZWTByQ05PeDB3RytSSUFOdz09IiwibWFjIjoiNTQzN2QzYWU2NTExZDllYWVhNTUwOWMzYjU3N2MxZTdmMDNhN2FkNTdkYzc0NDA2Y2Q4YmQxN2MxYjgzMTlkNSIsInRhZyI6IiJ9?field=1": "pdf",
-    "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IklYajUzK25XNHI0Z0puelE4Ynl6Znc9PSIsInZhbHVlIjoiS2RWNktMY3hhT3U1cUhmWC9VYUx1Zz09IiwibWFjIjoiYjc3ZjlkYmJiN2UyODA3ZGU4MTk0Yjk2NDgwZjMzNjUzNTM1YTgzMjI0MWUzODRlZDcwYmQ1YTY1MDY5YmNkMCIsInRhZyI6IiJ9?field=1": "pdf"
+    "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IklYajUzK25XNHI0Z0puelE4Ynl6Znc9PSIsInZhbHVlIjoiS2RWNktMY3hhT3U1cUhmWC9VYUx1Zz09IiwibWFjIjoiYjc3ZjlkYmJiN2UyODA3ZGU4MTk0Yjk2NDgwZjMzNjUzNTM1YTgzMjI0MWUzODRlZDcwYmQ1YTY1MDY5YmNkMCIsInRhZyI6IiJ9?field=1": "pdf",
+    "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlI3dlNJS0t4bWlRaGVPSmZWdTRxelE9PSIsInZhbHVlIjoiZkxVRXl0a2tEV3Y1STcyMU5ZeFU5Zz09IiwibWFjIjoiZmJjNWQxNGFhOGVjMmNhMWE5ZGNmYTNkNGNiMzUxNWY4YjNiMmQxMmMyMzJkYTg1NmM1NGU3YjdhYjgxYjIxZiIsInRhZyI6IiJ9?field=1": "pdf"
    }
   },
   {
@@ -3535,11 +3584,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6InVlWUJWZWtmbHhySEVjaEZQUjJhRkE9PSIsInZhbHVlIjoiOHlEUGRnRFQ2bFQ4WUgwQkdwRW9Ndz09IiwibWFjIjoiZjgyOTRmZjc3NDlhMTUwYjBkYWJhZDRiYTNhZjZlMDU3OWMzZDhhZmIxZjdiZGM3NzkxZGE1OGRhMGIyZjM5YiIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6Ikl4SW9nZVVBN2doM0cvOWcxTW9hdWc9PSIsInZhbHVlIjoiOXY4R3ZINW1YOTNsZENCR014bmhKZz09IiwibWFjIjoiYTg3ZmMyYzIwYjJhN2VmNzU4ZjA3MjYxNDhmNDVlYjBiMmQ4ZjJmYjFmMTVlZTc0YTFkNzQ2ODY0N2E1OWRkZSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3582,11 +3631,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjEzNDdSVTNKODZ4bkpGUFBDUWtnaEE9PSIsInZhbHVlIjoiV3FlcG9xQ3locFFTcUE1Uk9uTThKQT09IiwibWFjIjoiZjdmY2E3MWVhNzM0OWE2M2FkNjI2MDYzYzU2OWY1YjQ1ZTdiNGI4MTVkNTQ1MDM2Njc2ZDZhODNiNDZjZjA4OSIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6InRIZkZKWmFrTEZwd2RkcU93eWExcXc9PSIsInZhbHVlIjoiSHlCOCtHSzFmbFRsSG1VdnlWeU1BQT09IiwibWFjIjoiMGU5Y2UzNzU0MmU2ZTBkNDgzMmZlMTE1Yjk3MDU0MzNhNDEwMjhhNGNiODViOTUwYzI4YzNhYTIxOWQ0ZmFlNyIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3632,11 +3681,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjBHR3JOckRvOFhZOTI0ZWZkbTl6OHc9PSIsInZhbHVlIjoienZnZDg5SUI0TkE0VEpsUDFhazRmUT09IiwibWFjIjoiMzljYzk2YmQ0MWQ2YzE3Nzc2NzNlZjk3YmMwMTY0NGViZmE2OTI1MWQ2OGY0ZmQ0NjQ0ZmEzYzU2NzBjYWQzNiIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IkV1c2RNWWFJRXJzTmoyTjZQVnk2UEE9PSIsInZhbHVlIjoiQTNwdDRlMHRpdHFtb1VxcW1SOTVPZz09IiwibWFjIjoiMmY2ZTgzMDczZDk1ZTM2OWVmMzc0YjhlNzAzNjk4MGY5OWM1NjY4MDdmOGE2ZTdkY2NhZjg5NmFjMTZlYTcxMiIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3679,11 +3728,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6Ik44WXlTcnlQZFlUVU9QTUxRR3FoYmc9PSIsInZhbHVlIjoiN1ZYbGd3MzhiVWVlN01Oc3h3QytPUT09IiwibWFjIjoiYWQzMzVmNjQ0MTRhNzU5NGMwMGIwYTA5Njc0YmMyZmQ5MDYyZjhiZjYzNTg2OTdiMDY5NjczMDE5NjhjY2YxNSIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjVzc0pUdDJDOU5kcGNteFJTdS9xUFE9PSIsInZhbHVlIjoibEZVaVZ3d2IyVjhTdVZ3NE92MlBVQT09IiwibWFjIjoiNTg4ZTBhMzk5NjBiMDg4MzZlNzA1NzkyZWFmZTk0N2IyNzNhMzNkYWYzNTgyOGE4NjY0YmQwM2ZiMjdmZTRjNCIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3729,11 +3778,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlFtUXNoS3BFVnZmY1JVM1kzVFRMbUE9PSIsInZhbHVlIjoiTHZSYzhlUGJmVjFzNHYwS0ZtV2hrZz09IiwibWFjIjoiZTA0MjBjM2M4NDQ5NWRjMTU0NDUwY2ViZTExNjhlNjQ4ZTAyMDJmMjExNzNjOGYxYmUyZWI1YjA2ZmU4OGU5NCIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjVYcHJTdVBtU1dYMVFLeDZWRU4rQnc9PSIsInZhbHVlIjoiQU5ldk9WeFBJZnRsd2dGVzB6OVhXZz09IiwibWFjIjoiN2ZmNDVmYjEzMDYxMzFiMWQ1ZTAwZjhiYjAyY2Y5NWMyMDNmNWFmMzJhN2IzOTJhMDJkYzFjMDVlYTBkMzUxOSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3776,11 +3825,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlhFL3owRHgyOTBOTGcwTm84dVpQZUE9PSIsInZhbHVlIjoiVXB3cS9ZUVRzaFR2ZUVxSkt1RDh1dz09IiwibWFjIjoiYTkyZTRhMjY3MDIxMzM1NzAzNGM3MWE2ZGNhMzYxZDExZjJkOTNlOWU0Zjg0Nzk4OTg5YjZkOTliYzQ2ZTYxOSIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6InRIaHU1WGxCK2VGMTRUSzZHZC9JSGc9PSIsInZhbHVlIjoiQ3lqajRhaUFCRGdZejZub1JzT2Jvdz09IiwibWFjIjoiMmM0NWViNjkxYTY0N2UzZGUwMDg1ZTI0NmIzNWM5ZTJjZGI2OGQwMmJhMTllNDU1M2ZhYTY1OWMwYzBjOTIxMyIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3851,11 +3900,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6Ikw4NkVmdnRGTHhsRUxiZUs0WU9Pd1E9PSIsInZhbHVlIjoianQ2MVV0cEJZWHViZncrTzlrTzB4QT09IiwibWFjIjoiNTkwZDg0YzFiNjM5Y2FlYTRkZjRmNTgwMDE0YmExMDQ3OTRmMmNhODk0YTNhMWQyMWI4Nzk0NGU2MGQ0Y2VjNiIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjVIdTUwYm5qalhlK3BVbVlobUYxUWc9PSIsInZhbHVlIjoiZSttYjNTaG5TNW1aSGcvMGxBd2JRQT09IiwibWFjIjoiZjNjMDEwMzY0NDJkOWNlNjFhZjRiMGRmOTkyNDgwYzA4YTg4YTE1ZDFlOGViOTQ4YTE5N2NjMDNiZTgwYWQwZSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -3901,11 +3950,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlZvWTNVNjFKZC9UTWwvU0NFYkJHOUE9PSIsInZhbHVlIjoiK0VXUTIzZzREcWtzWVR0Q2NZVlVMZz09IiwibWFjIjoiNjEwNWUwZGQyOGZmYmViZmEwNGJhMWEzMzE2YjI2YzZjMWI0OGQyM2FjYzRmYzFkM2Y4YTI4ZjJkYTg0YmE3NyIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6InFnZzVscXV4SWdJb2pMNW1obkVzSUE9PSIsInZhbHVlIjoiSG95WndoYkJDdW9mY3krUU1LOGRBZz09IiwibWFjIjoiMWRmYjFiZjE3M2RlNzQzNmMxNjI2NmQ0MTI0NmQ2MzFmY2M4OTdmMWM5ZWM2YjZkYjcwN2VhMTgyMmUxNDhlOSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -4016,11 +4065,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IkVadHhtN0k4L3AwaGUvTE8vNWxWM2c9PSIsInZhbHVlIjoiNjFWaVdtWEhSNE9RZlhlbGVRcWFIZz09IiwibWFjIjoiMmNmNmYxOGZkOTU0Yjg3YTg1ODg0ODQ4MjU5NTJhODgxNDU0ODZhZDcxZThkMWE4MWIyMDFhNDg0N2UyYmE4MSIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6ImgzNUVpRVM5NWJYNlZ6S3hXR1JqRmc9PSIsInZhbHVlIjoiNmxVL3pJNC9XdFN5U2lJTUw1cDJHZz09IiwibWFjIjoiZGNmYzZmZDI2ODhiOWZlOTU0M2YzZjdiMzcxZDI5MDBjNWQxYjg5MWUwNTNkMTIzODkyMGNmNjRjNTg4MjA4OCIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -4066,11 +4115,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6ImVRVWkxa1gyZWljTHMxcHJDdUV6SHc9PSIsInZhbHVlIjoiS2U0ZFFUSzZrT2dxZ0VnNDNsS1U4QT09IiwibWFjIjoiYmUyYjViMjczNGQzZjc5MTMyMmIwNzBiZGIyNGY0NjExN2QyOTFjZTA5MTQwOTdlMzUyM2E4MTMwNzg4MGU0ZiIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IkxoNXpGSTFtWXFRRzU3WGFONlVNREE9PSIsInZhbHVlIjoieXg5Lzh1anZGT2g5bzBDb1M5bnMwQT09IiwibWFjIjoiYTliYjRmZTRhNjMyOGYwZWU4MDlkODk3MjM2YmI5MDlmZDg4ZTgzYzAwNDJhZDc1NjlkNTZkNDJiM2UzZDgxZiIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -4144,11 +4193,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6Ikk0bHF6dmJzUDBEeDVGMEtEN2NKL2c9PSIsInZhbHVlIjoiT21KeEhrbGk2ZUh1MUhVcXlsTmRsZz09IiwibWFjIjoiOTFkMTVhMjQzOWNjNjA5MDRhZDU2NTkzN2FlMWJiMDkzZTZkNTNhY2Q5MWEzMWZkMzRjOWU5NjkyYjAwOGM1YyIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlRKQnpnVFBpVmhob2RwemxZcyttT1E9PSIsInZhbHVlIjoiN0JQcmQ0Vmp3aGJnTGNUYWY0SW1Odz09IiwibWFjIjoiNDU3YmIzYzNkMWEyZTZhNWMzYzJkOWM5YmM0YmI2MWRkZDQzY2I4ZWM0MWNmZGZmNTEzNmRhZDgyMWMzOTk3MiIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -4194,21 +4243,21 @@
    "attachments": [
     {
      "name": "요약본",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlN4RXRRdng3a0Z4c2gvbnRhcndnZ3c9PSIsInZhbHVlIjoiMzVNYnd6eEtpU0lkcXBaQit2ZktFZz09IiwibWFjIjoiYzJkYzdlMDk3MDM2ZDgxOTc4OTNmMWExNTFiMDgyNjJkY2NkNzRmMmM0MDk4ODIwMWNkMTk3NDc4N2VlOTQ3YiIsInRhZyI6IiJ9?field=2",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjR4bmhxWGpjSGhFNWR5TzB2cnVwWkE9PSIsInZhbHVlIjoibnBoeDB2aTVKNzZQdHB1bW1JN2s4QT09IiwibWFjIjoiMTBkOWJlMDVmMDBlMmRlNjE2ZGUyNWI0NTg2ODFlOTU2Mzk1M2FmNTJhYjA1NDQzYWQ4MDAyMDYyY2M2ZmVmMSIsInRhZyI6IiJ9?field=2",
      "kind": "file"
     },
     {
      "name": "교육 슬라이드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IkFmRVg3Y1UrTGQ2L3VGanRGQzFRb1E9PSIsInZhbHVlIjoiT2lVQWFOMUZXMVpELzBDdjBFNXlCdz09IiwibWFjIjoiNDY3OGIyMWE0MjI3ZDA5OTYzZjk0MGUxYjdkN2JhZTZlZmRlNThmOWQyMTdlN2FhMTNmNTVmMThkYzRhYzYzMyIsInRhZyI6IiJ9?field=3",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlFtUjZnZms0eHRKRHpZb3JaUWh2T2c9PSIsInZhbHVlIjoiZHhBclNHUkt0K1Y4NFYzRzd3ZDhpdz09IiwibWFjIjoiOGNkOTIyZDcwNTA5ZDkzOTNmZjY1ZThkYjgxMTU4MDU1YWI3OWEwYzkxNjJhNDk2NGZkNWRmNGI0ZWQ5NTllZSIsInRhZyI6IiJ9?field=3",
      "kind": "file"
     },
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IjhZRnNoYzMwSmtaSmIyQkpXN3JhT0E9PSIsInZhbHVlIjoiNW80cXRSSGY4dlV4SldYYVlOYkxiZz09IiwibWFjIjoiY2FkZDQ0NWIwZDkwYjQ1OTZmODE3NjNhMDFkMWI1OGM3NTliODU1YmVkYTE4MjJkZWIwNGNjODM4YWI3ZDdhOCIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IkVRYkxqd2VhSFRudnF0OU4vT2lKcUE9PSIsInZhbHVlIjoia0g2T0JGVlI1eVZtN0trNGE2WTUyUT09IiwibWFjIjoiYjVjMDFiOGQ1YTAyMDgwNjgxMjRmYjMxN2MyYTRlYTkyMTU2MmM4NGNkYjM3OWNhMGRmY2I3ZGQyOWM4ZjNhMSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -4292,11 +4341,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6Imh0SlhaUThNbmF1MEt6a0QyMEhac2c9PSIsInZhbHVlIjoianZxZm44dHJCT2RReEZXdk5SMk02UT09IiwibWFjIjoiYzIyZDIyZWEzZWJkODE2Y2M3MWQ4OWRjNjgwYjE5N2M1NmNiZTk1ODVlMjJmZGI2MjIzNTVjNTFhODg3ZTE3OSIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6Ii94Unk4enJUdTRKa3BEOWVrU0VPdFE9PSIsInZhbHVlIjoiUXYvVkw2RXVVVVNobloxcloweERQQT09IiwibWFjIjoiYWMzMzhlN2M2MTU1YmE2YjQ2ODM4Zjg5ODc1ZmIyNmQzMjBhNTg2Mzk2YTllMTdkNTM4MGJjM2EzZjQwMjZiOSIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -4379,11 +4428,11 @@
    "attachments": [
     {
      "name": "다운로드",
-     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlNHbzgyOXc4VlJoR1ZVQmdsNFpCb0E9PSIsInZhbHVlIjoiek5iL0NyZlFIeWpKaXBtMzBPUE5pZz09IiwibWFjIjoiZjkxNzU5ZmMwNzMxMDZkZjdlM2I1ZWE1MGYxZmVhODY3NzZhODg5MDFmNDY1ZDI0MmM1MmJiZDIzYmViMmVjMCIsInRhZyI6IiJ9?field=1",
+     "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6IlhsbXMwSGVzWXZtUjlJRWtzdms5QlE9PSIsInZhbHVlIjoiMm5VOFl1VU5kUkk0aThTL25HbytoUT09IiwibWFjIjoiMjIwM2UxY2U2ZjY4ZDIwZDk0NmFmNGEyOTYyNTFhYjk0YjQ4YzE1ODE5YzJlMTJjNDJmZmZmNDdjYzkzZGZmNyIsInRhZyI6IiJ9?field=1",
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2012-12-01",
    "date_precision": "day",
@@ -4569,8 +4618,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kcr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -4630,8 +4679,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kcr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -4664,8 +4713,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kcr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -4802,7 +4851,7 @@
    "date": "2019-10-30",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -4827,7 +4876,7 @@
    "date": "2025-09-16",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -4852,7 +4901,7 @@
    "date": "2021-09-02",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -4883,7 +4932,7 @@
    "date": "2025-09-09",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -4908,7 +4957,7 @@
    "date": "2016-10-13",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -4933,7 +4982,7 @@
    "date": "2019-11-08",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -4958,7 +5007,7 @@
    "date": "2019-10-30",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -4983,7 +5032,7 @@
    "date": "2023-11-30",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5008,7 +5057,7 @@
    "date": "2017-10-13",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5033,7 +5082,7 @@
    "date": "2019-06-21",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5061,7 +5110,7 @@
    "date": "2018-04-10",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5086,7 +5135,7 @@
    "date": "2016-10-12",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5111,7 +5160,7 @@
    "date": "2021-07-05",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5139,7 +5188,7 @@
    "date": "2023-05-26",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5164,7 +5213,7 @@
    "date": "2019-06-19",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5189,7 +5238,7 @@
    "date": "2019-05-15",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5217,7 +5266,7 @@
    "date": "2021-05-07",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5242,7 +5291,7 @@
    "date": "2023-07-25",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5267,7 +5316,7 @@
    "date": "2016-03-23",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5292,7 +5341,7 @@
    "date": "2017-10-13",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5322,7 +5371,7 @@
    "date": "2025-07-09",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5347,7 +5396,7 @@
    "date": "2019-10-22",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5372,7 +5421,7 @@
    "date": "2023-07-27",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -5411,8 +5460,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5440,8 +5489,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5472,8 +5521,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5501,8 +5550,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5533,8 +5582,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5565,8 +5614,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5597,8 +5646,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5629,8 +5678,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5661,8 +5710,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5693,8 +5742,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5725,8 +5774,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": false
   },
   {
@@ -5754,8 +5803,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5783,8 +5832,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5812,8 +5861,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5841,8 +5890,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5870,8 +5919,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5902,8 +5951,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5931,8 +5980,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5960,8 +6009,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -5992,8 +6041,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6021,8 +6070,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6050,8 +6099,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6079,8 +6128,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6111,8 +6160,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6140,8 +6189,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6169,8 +6218,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kges",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6202,8 +6251,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kgs",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6234,8 +6283,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kgs",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6256,7 +6305,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2021",
    "date_precision": "year",
@@ -6284,7 +6333,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2018",
    "date_precision": "year",
@@ -6312,7 +6361,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2018",
    "date_precision": "year",
@@ -6337,7 +6386,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024",
    "date_precision": "year",
@@ -6362,7 +6411,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2022",
    "date_precision": "year",
@@ -6387,7 +6436,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2018",
    "date_precision": "year",
@@ -6412,7 +6461,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2018",
    "date_precision": "year",
@@ -6440,7 +6489,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2018",
    "date_precision": "year",
@@ -6468,7 +6517,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2018",
    "date_precision": "year",
@@ -6496,7 +6545,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2018",
    "date_precision": "year",
@@ -6524,7 +6573,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2018",
    "date_precision": "year",
@@ -6549,7 +6598,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024",
    "date_precision": "year",
@@ -6574,7 +6623,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024",
    "date_precision": "year",
@@ -6602,8 +6651,8 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "date": "2024",
    "date_precision": "year",
    "date_source": "title",
@@ -6653,8 +6702,8 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "date": "2026",
    "date_precision": "year",
    "date_source": "title",
@@ -6689,8 +6738,8 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "date": "2016",
    "date_precision": "year",
    "date_source": "title",
@@ -6718,8 +6767,8 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "date": "2023",
    "date_precision": "year",
    "date_source": "title",
@@ -6747,8 +6796,8 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "date": "2026",
    "date_precision": "year",
    "date_source": "title",
@@ -6776,8 +6825,8 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "date": "2025",
    "date_precision": "year",
    "date_source": "title",
@@ -6802,8 +6851,8 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "date": "2022",
    "date_precision": "year",
    "date_source": "title",
@@ -6835,8 +6884,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kosar",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -6885,9 +6934,9 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "date": "2021",
    "date_precision": "year",
    "date_source": "title",
@@ -6911,9 +6960,9 @@
      "kind": "zip"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "date": "2017",
    "date_precision": "year",
    "date_source": "title",
@@ -6937,9 +6986,9 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "date": "2023",
    "date_precision": "year",
    "date_source": "title",
@@ -6963,9 +7012,9 @@
      "kind": "zip"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "date": "2022",
    "date_precision": "year",
    "date_source": "title",
@@ -6989,9 +7038,9 @@
      "kind": "zip"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "date": "2014",
    "date_precision": "year",
    "date_source": "title",
@@ -7019,7 +7068,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-15",
    "date": "2020",
@@ -7044,9 +7093,9 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "date": "2022",
    "date_precision": "year",
    "date_source": "title",
@@ -7080,8 +7129,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kps",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7112,8 +7161,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kps",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7141,8 +7190,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kps",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7173,8 +7222,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kps",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7205,8 +7254,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kps",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7237,8 +7286,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kps",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7269,8 +7318,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7301,8 +7350,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7333,8 +7382,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7365,8 +7414,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7397,8 +7446,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7429,8 +7478,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7461,8 +7510,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7493,8 +7542,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7525,8 +7574,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7557,8 +7606,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7589,8 +7638,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7621,8 +7670,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7653,8 +7702,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7682,8 +7731,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksbmr",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -7700,7 +7749,7 @@
    "date": "2022-11-11",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -7728,7 +7777,7 @@
    "date": "2025-08-18",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -7759,7 +7808,7 @@
    "date": "2024-10-30",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -7787,7 +7836,7 @@
    "date": "2021-07-13",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -7818,7 +7867,7 @@
    "date": "2021-10-19",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -7846,7 +7895,7 @@
    "date": "2024-10-30",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -7874,7 +7923,7 @@
    "date": "2022-07-22",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -7902,7 +7951,7 @@
    "date": "2020-05-18",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -7935,7 +7984,7 @@
    "date": "2021-06-16",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -7965,7 +8014,7 @@
    "date": "2019-06-25",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -7998,7 +8047,7 @@
    "date": "2020-10-22",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8028,7 +8077,7 @@
    "date": "2020-11-27",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8061,7 +8110,7 @@
    "date": "2020-11-16",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8091,7 +8140,7 @@
    "date": "2019-06-19",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8121,7 +8170,7 @@
    "date": "2020-03-16",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8151,7 +8200,7 @@
    "date": "2019-06-12",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8187,7 +8236,7 @@
    "date": "2019-06-25",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8217,7 +8266,7 @@
    "date": "2019-06-25",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8250,7 +8299,7 @@
    "date": "2016-06-15",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8288,7 +8337,7 @@
    "date": "2021-06-01",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8318,7 +8367,7 @@
    "date": "2014-12-11",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8353,7 +8402,7 @@
    "date": "2019-06-12",
    "date_precision": "day",
    "date_source": "detail",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-16",
    "detail_v": 2,
@@ -8387,8 +8436,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksog",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -8416,8 +8465,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksog",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -8445,8 +8494,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksog",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -8477,8 +8526,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kosar",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -8509,8 +8558,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kosar",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -8538,8 +8587,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kosar",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -8570,8 +8619,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kosar",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -8628,7 +8677,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024-09-23",
    "date_precision": "day",
@@ -8657,7 +8706,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024-09-23",
    "date_precision": "day",
@@ -8881,7 +8930,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -8913,7 +8962,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -8970,7 +9019,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -8999,7 +9048,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-01-21",
    "date_precision": "day",
@@ -9058,7 +9107,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -9087,7 +9136,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024-09-23",
    "date_precision": "day",
@@ -9146,7 +9195,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024-10-16",
    "date_precision": "day",
@@ -9202,7 +9251,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-04-16",
    "date_precision": "day",
@@ -9292,7 +9341,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -9329,7 +9378,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2026-10-27",
    "date_precision": "day",
@@ -9386,7 +9435,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-04-16",
    "date_precision": "day",
@@ -9442,7 +9491,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2026-10-27",
    "date_precision": "day",
@@ -9529,7 +9578,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -9561,7 +9610,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -9590,7 +9639,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2026-10-27",
    "date_precision": "day",
@@ -9611,7 +9660,7 @@
    "url": "https://gastrokorea.org/bbs2/index.php?code=guide3&category=&gubun=&page=1&number=2189&mode=view&keyfield=&key=",
    "link_resolved": true,
    "lang": "ko",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024-09-23",
    "date_precision": "day",
@@ -9667,7 +9716,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -9699,7 +9748,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-12-12",
    "date_precision": "day",
@@ -9755,7 +9804,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024-09-23",
    "date_precision": "day",
@@ -9811,7 +9860,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -9902,7 +9951,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -10015,7 +10064,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2026-10-27",
    "date_precision": "day",
@@ -10043,7 +10092,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2026-10-27",
    "date_precision": "day",
@@ -10074,7 +10123,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-16",
    "date": "2024-04-05",
    "date_precision": "day",
@@ -10138,8 +10187,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10170,8 +10219,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10202,8 +10251,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10231,8 +10280,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10263,8 +10312,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10296,8 +10345,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10328,8 +10377,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10360,8 +10409,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10392,8 +10441,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10421,8 +10470,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10450,8 +10499,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10482,8 +10531,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10511,8 +10560,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10543,8 +10592,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10575,8 +10624,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksog",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10607,8 +10656,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10639,8 +10688,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10668,8 +10717,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10700,8 +10749,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksog",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10732,8 +10781,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10764,8 +10813,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksgo",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -10782,7 +10831,7 @@
    "date": "2026-05-22",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10800,7 +10849,7 @@
    "date": "2022-11-05",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10818,7 +10867,7 @@
    "date": "2023-11-03",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10836,7 +10885,7 @@
    "date": "2026-05-22",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10854,7 +10903,7 @@
    "date": "2025-11-06",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10872,7 +10921,7 @@
    "date": "2023-01-19",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10890,7 +10939,7 @@
    "date": "2026-05-08",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10908,7 +10957,7 @@
    "date": "2026-11-05",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10926,7 +10975,7 @@
    "date": "2024-11-08",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10947,7 +10996,7 @@
    "date": "2026-11-05",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -10976,8 +11025,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksh-hema",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11008,8 +11057,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksh-hema",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11040,8 +11089,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksh-hema",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11072,8 +11121,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksh-hema",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11105,8 +11154,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksh-hema",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11138,8 +11187,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksh-hema",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11167,8 +11216,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksh-hema",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11199,8 +11248,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kshf",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11228,8 +11277,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kshf",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11260,8 +11309,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kshf",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11289,8 +11338,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kshf",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11321,8 +11370,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kshf",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11350,8 +11399,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kshf",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11379,8 +11428,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kshf",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11408,8 +11457,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kshf",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -11460,7 +11509,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11491,7 +11540,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11519,7 +11568,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2026",
    "date_precision": "year",
@@ -11545,7 +11594,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2020",
    "date_precision": "year",
@@ -11571,7 +11620,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2017",
    "date_precision": "year",
@@ -11600,7 +11649,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11660,7 +11709,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11694,7 +11743,7 @@
    "date": "2020-03-01",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "pub_year": "2020"
@@ -11747,7 +11796,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024",
    "date_precision": "year",
@@ -11773,7 +11822,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11801,7 +11850,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11829,7 +11878,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11857,7 +11906,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2019",
    "date_precision": "year",
@@ -11883,7 +11932,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11914,7 +11963,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11942,7 +11991,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -11998,7 +12047,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2017",
    "date_precision": "year",
@@ -12057,7 +12106,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2021",
    "date_precision": "year",
@@ -12115,7 +12164,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12204,7 +12253,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12264,7 +12313,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12295,7 +12344,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12355,7 +12404,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12474,7 +12523,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12534,7 +12583,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12562,7 +12611,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12593,7 +12642,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12621,7 +12670,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12681,7 +12730,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -12902,8 +12951,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksmenop",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -12931,8 +12980,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksmenop",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -12960,8 +13009,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksmenop",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -12989,8 +13038,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksmenop",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -13041,7 +13090,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true,
    "file_checked": "2026-11-15",
@@ -13204,7 +13253,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2023",
    "date_precision": "year",
@@ -13394,7 +13443,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024",
    "date_precision": "year",
@@ -13422,7 +13471,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2026-01",
    "date_precision": "month",
@@ -13450,7 +13499,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-11",
    "date_precision": "month",
@@ -13481,7 +13530,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-12",
    "date_precision": "month",
@@ -13509,7 +13558,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2026-04",
    "date_precision": "month",
@@ -13540,7 +13589,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-06",
    "date_precision": "month",
@@ -13630,7 +13679,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-10",
    "date_precision": "month",
@@ -13689,7 +13738,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2025-07",
    "date_precision": "month",
@@ -13717,7 +13766,7 @@
      "kind": "file"
     }
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2024-12",
    "date_precision": "month",
@@ -13783,8 +13832,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -13815,8 +13864,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -13847,8 +13896,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -13879,8 +13928,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -13911,8 +13960,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -13945,8 +13994,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -13974,8 +14023,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14006,8 +14055,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14038,8 +14087,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14067,8 +14116,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksnm",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14099,8 +14148,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksog",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14131,8 +14180,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "ksog",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14152,7 +14201,7 @@
    "date": "2018-07-27",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14182,7 +14231,7 @@
    "date": "2026-09-10",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14210,7 +14259,7 @@
    "date": "2026-09-10",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14271,7 +14320,7 @@
    "date": "2018-04-25",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14304,7 +14353,7 @@
    "date": "2022-09-15",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14367,7 +14416,7 @@
    "date": "2024-01-08",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14448,7 +14497,7 @@
    "date": "2022-09-15",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14481,7 +14530,7 @@
    "date": "2016-04-04",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14584,7 +14633,7 @@
    "date": "2026-09-10",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14642,7 +14691,7 @@
    "date": "2016-04-04",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14667,7 +14716,7 @@
    "date": "2018-11-21",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14725,7 +14774,7 @@
    "date": "2022-11-18",
    "date_precision": "day",
    "date_source": "list",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "attachments": [
     {
@@ -14761,8 +14810,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kps",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14790,8 +14839,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kspe",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14819,8 +14868,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kspe",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14848,8 +14897,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kspe",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14877,8 +14926,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kspe",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14909,8 +14958,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kps",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14941,8 +14990,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kspghan",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -14969,7 +15018,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-17",
    "detail_v": 2,
@@ -15006,7 +15055,7 @@
    "date": "2022",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-17",
    "detail_v": 2,
@@ -15043,7 +15092,7 @@
    "date": "2018",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-17",
    "detail_v": 2,
@@ -15080,7 +15129,7 @@
    "date": "2020",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "backfill": true,
    "checked": "2026-11-17",
    "detail_v": 2,
@@ -15113,8 +15162,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -15141,7 +15190,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15169,7 +15218,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15197,7 +15246,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15225,7 +15274,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15251,7 +15300,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2023",
    "date_precision": "year",
@@ -15285,7 +15334,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15313,7 +15362,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15341,7 +15390,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15369,7 +15418,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15428,7 +15477,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15456,7 +15505,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15484,7 +15533,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15512,7 +15561,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15540,7 +15589,7 @@
    "date": "2026",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15568,7 +15617,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15593,7 +15642,7 @@
      "kind": "pdf"
     }
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "date": "2022",
    "date_precision": "year",
@@ -15627,7 +15676,7 @@
    "date": "2024",
    "date_precision": "year",
    "date_source": "list",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "checked": "2026-11-15",
    "backfill": true
   },
@@ -15659,8 +15708,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -15691,8 +15740,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -15723,8 +15772,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -15752,8 +15801,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -15781,8 +15830,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   },
   {
@@ -15810,8 +15859,8 @@
    "date_precision": "day",
    "date_source": "journal",
    "journal_of": "kes",
-   "last_seen": "2026-12-09",
-   "checked": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "checked": "2026-12-10",
    "backfill": true
   }
  ]
