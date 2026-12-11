@@ -21,29 +21,29 @@
   },
   "kges": {
    "id": "kges",
-   "run_at": "2026-12-10T16:38:09+09:00",
+   "run_at": "2026-12-11T18:14:29+09:00",
    "boards": [
     {
      "url": "https://www.e-ce.org",
      "name": "Clinical Endoscopy",
      "source": "journal",
-     "pages": 1,
-     "rows": 34,
-     "matched": 15,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:38:09+09:00"
   },
   "kasl": {
    "id": "kasl",
-   "run_at": "2026-12-10T16:38:09+09:00",
+   "run_at": "2026-12-11T18:14:29+09:00",
    "boards": [
     {
      "url": "https://www.kasl.org/bbs/?code=guide",
@@ -61,11 +61,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:09+09:00"
+   "last_ok": "2026-12-11T18:14:29+09:00"
   },
   "kasid": {
    "id": "kasid",
-   "run_at": "2026-12-10T16:38:09+09:00",
+   "run_at": "2026-12-11T18:14:29+09:00",
    "boards": [
     {
      "url": "https://www.kasid.org/academic/education/guide/01",
@@ -83,7 +83,7 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:09+09:00"
+   "last_ok": "2026-12-11T18:14:29+09:00"
   },
   "kchugr": {
    "id": "kchugr",
@@ -107,29 +107,29 @@
   },
   "ksnm": {
    "id": "ksnm",
-   "run_at": "2026-12-10T16:38:09+09:00",
+   "run_at": "2026-12-11T18:14:29+09:00",
    "boards": [
     {
      "url": "https://www.jnmjournal.org",
      "name": "Journal of Neurogastroenterology and Motility",
      "source": "journal",
-     "pages": 1,
-     "rows": 22,
-     "matched": 10,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:38:09+09:00"
   },
   "ksc": {
    "id": "ksc",
-   "run_at": "2026-12-10T16:38:14+09:00",
+   "run_at": "2026-12-11T18:14:33+09:00",
    "boards": [
     {
      "url": "https://www.circulation.or.kr/bbs/index.php?code=guide&category=X",
@@ -147,33 +147,33 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:14+09:00"
+   "last_ok": "2026-12-11T18:14:33+09:00"
   },
   "kshf": {
    "id": "kshf",
-   "run_at": "2026-12-10T16:38:17+09:00",
+   "run_at": "2026-12-11T18:14:36+09:00",
    "boards": [
     {
      "url": "https://www.e-heartfailure.org",
      "name": "International Journal of Heart Failure",
      "source": "journal",
-     "pages": 1,
-     "rows": 13,
-     "matched": 8,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:38:17+09:00"
   },
   "klcs": {
    "id": "klcs",
-   "run_at": "2026-12-10T16:38:09+09:00",
+   "run_at": "2026-12-11T18:14:29+09:00",
    "boards": [
     {
      "url": "https://www.livercancer.or.kr/html/?pmode=guidelines",
@@ -191,11 +191,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:09+09:00"
+   "last_ok": "2026-12-11T18:14:29+09:00"
   },
   "khrs": {
    "id": "khrs",
-   "run_at": "2026-12-10T16:38:18+09:00",
+   "run_at": "2026-12-11T18:14:36+09:00",
    "boards": [
     {
      "url": "https://www.k-hrs.org/expert/guide/atrial",
@@ -218,7 +218,7 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:18+09:00"
+   "last_ok": "2026-12-11T18:14:36+09:00"
   },
   "kscvi": {
    "id": "kscvi",
@@ -234,32 +234,29 @@
   },
   "kes": {
    "id": "kes",
-   "run_at": "2026-12-10T16:38:23+09:00",
+   "run_at": "2026-12-11T18:14:39+09:00",
    "boards": [
     {
      "url": "https://www.e-enm.org",
      "name": "Endocrinology and Metabolism",
      "source": "journal",
-     "pages": 1,
-     "rows": 39,
-     "matched": 18,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
-     "routed": {
-      "kta": 6,
-      "ksso": 1
-     }
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
+     "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:38:23+09:00"
   },
   "ksola": {
    "id": "ksola",
-   "run_at": "2026-12-10T16:38:21+09:00",
+   "run_at": "2026-12-11T18:14:37+09:00",
    "boards": [
     {
      "url": "https://www.lipid.or.kr/reference/guideline.php",
@@ -277,33 +274,33 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:21+09:00"
+   "last_ok": "2026-12-11T18:14:37+09:00"
   },
   "kta": {
    "id": "kta",
-   "run_at": "2026-12-10T16:38:25+09:00",
+   "run_at": "2026-12-11T18:14:40+09:00",
    "boards": [
     {
      "url": "https://www.thyroid.kr/board/list.html?code=c_guide",
      "name": "진료지침",
      "source": "config",
-     "pages": 2,
-     "rows": 17,
-     "matched": 17,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null
+     "error": "목록 접속 실패"
     }
    ],
-   "error": null,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
    "file_dates": 0,
    "file_kinds": 0,
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-10T16:38:25+09:00"
   },
   "kda": {
    "id": "kda",
-   "run_at": "2026-12-10T16:38:23+09:00",
+   "run_at": "2026-12-11T18:14:37+09:00",
    "boards": [
     {
      "url": "https://www.diabetes.or.kr/bbs/?code=guide",
@@ -376,55 +373,55 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:23+09:00"
+   "last_ok": "2026-12-11T18:14:37+09:00"
   },
   "ksbmr": {
    "id": "ksbmr",
-   "run_at": "2026-12-10T16:38:28+09:00",
+   "run_at": "2026-12-11T18:14:49+09:00",
    "boards": [
     {
      "url": "https://e-jbm.org",
      "name": "Journal of Bone Metabolism",
      "source": "journal",
-     "pages": 1,
-     "rows": 19,
-     "matched": 14,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:38:28+09:00"
   },
   "ksso": {
    "id": "ksso",
-   "run_at": "2026-12-10T16:38:40+09:00",
+   "run_at": "2026-12-11T18:15:13+09:00",
    "boards": [
     {
      "url": "https://www.kosso.or.kr/popup/obesity_cpg.html",
      "name": "비만 진료지침",
      "source": "config",
-     "pages": 1,
-     "rows": 4,
-     "matched": 4,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null
+     "error": "목록 접속 실패"
     }
    ],
-   "error": null,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
    "file_dates": 0,
    "file_kinds": 0,
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-10T16:38:40+09:00"
   },
   "ksn": {
    "id": "ksn",
-   "run_at": "2026-12-10T16:38:42+09:00",
+   "run_at": "2026-12-11T18:15:40+09:00",
    "boards": [
     {
      "url": "https://ksn.or.kr/bbs/?code=guideline_k",
@@ -442,11 +439,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:42+09:00"
+   "last_ok": "2026-12-11T18:15:40+09:00"
   },
   "kattd": {
    "id": "kattd",
-   "run_at": "2026-12-10T16:38:45+09:00",
+   "run_at": "2026-12-11T18:15:44+09:00",
    "boards": [
     {
      "url": "https://new.lungkorea.org/board/guide",
@@ -462,12 +459,13 @@
    ],
    "error": null,
    "file_dates": 0,
+   "file_kinds": 18,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:45+09:00"
+   "last_ok": "2026-12-11T18:15:44+09:00"
   },
   "ksh": {
    "id": "ksh",
-   "run_at": "2026-12-10T16:38:15+09:00",
+   "run_at": "2026-12-11T18:14:35+09:00",
    "boards": [
     {
      "url": "https://www.koreanhypertension.org/reference/guide",
@@ -490,49 +488,49 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:15+09:00"
+   "last_ok": "2026-12-11T18:14:35+09:00"
   },
   "ksid": {
    "id": "ksid",
-   "run_at": "2026-12-10T16:38:53+09:00",
+   "run_at": "2026-12-11T18:16:07+09:00",
    "boards": [
     {
      "url": "https://www.ksid.or.kr/rang_board/list.html?code=ncov_guide_do",
      "name": "감염 질환별 가이드라인",
      "source": "config",
-     "pages": 2,
-     "rows": 29,
-     "matched": 29,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null
+     "error": "목록 접속 실패"
     }
    ],
-   "error": null,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
    "file_dates": 0,
    "file_kinds": 0,
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-10T16:38:53+09:00"
   },
   "kcr": {
    "id": "kcr",
-   "run_at": "2026-12-10T16:38:57+09:00",
+   "run_at": "2026-12-11T18:16:10+09:00",
    "boards": [
     {
      "url": "https://www.jrd.or.kr",
      "name": "Journal of Rheumatic Diseases",
      "source": "journal",
-     "pages": 1,
-     "rows": 7,
-     "matched": 3,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:38:57+09:00"
   },
@@ -557,51 +555,51 @@
   },
   "ksh-hema": {
    "id": "ksh-hema",
-   "run_at": "2026-12-10T16:39:03+09:00",
+   "run_at": "2026-12-11T18:16:15+09:00",
    "boards": [
     {
      "url": "https://www.bloodresearch.or.kr",
      "name": "Blood Research",
      "source": "journal",
-     "pages": 1,
-     "rows": 10,
-     "matched": 7,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:39:03+09:00"
   },
   "kgs": {
    "id": "kgs",
-   "run_at": "2026-12-10T16:39:22+09:00",
+   "run_at": "2026-12-11T18:16:41+09:00",
    "boards": [
     {
      "url": "https://www.e-agmr.org",
      "name": "Annals of Geriatric Medicine and Research",
      "source": "journal",
-     "pages": 1,
-     "rows": 16,
-     "matched": 2,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:39:22+09:00"
   },
   "ksmo": {
    "id": "ksmo",
-   "run_at": "2026-12-10T16:39:20+09:00",
+   "run_at": "2026-12-11T18:16:39+09:00",
    "boards": [
     {
      "url": "https://www.ksmo.or.kr/Pages/Publication/publication03.aspx",
@@ -619,11 +617,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:39:20+09:00"
+   "last_ok": "2026-12-11T18:16:39+09:00"
   },
   "kpba": {
    "id": "kpba",
-   "run_at": "2026-12-10T16:38:12+09:00",
+   "run_at": "2026-12-11T18:14:32+09:00",
    "boards": [
     {
      "url": "https://www.kpba.kr/html/?pmode=guideline",
@@ -646,11 +644,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:12+09:00"
+   "last_ok": "2026-12-11T18:14:32+09:00"
   },
   "ksg": {
    "id": "ksg",
-   "run_at": "2026-12-10T16:38:09+09:00",
+   "run_at": "2026-12-11T18:14:29+09:00",
    "boards": [
     {
      "url": "https://gastrokorea.org/bbs2/index.php?code=guide2",
@@ -679,11 +677,11 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:09+09:00"
+   "last_ok": "2026-12-11T18:14:29+09:00"
   },
   "kaaaci": {
    "id": "kaaaci",
-   "run_at": "2026-12-10T16:38:48+09:00",
+   "run_at": "2026-12-11T18:15:45+09:00",
    "boards": [
     {
      "url": "https://www.allergy.or.kr/board/treatment?gubun=1",
@@ -692,7 +690,7 @@
      "pages": 2,
      "rows": 30,
      "matched": 30,
-     "new": 1,
+     "new": 0,
      "members_only": 0,
      "error": null
     },
@@ -714,10 +712,10 @@
     "ok": true,
     "error": null
    },
-   "file_dates": 1,
+   "file_dates": 0,
    "file_kinds": 11,
    "ok": true,
-   "last_ok": "2026-12-10T16:38:48+09:00"
+   "last_ok": "2026-12-11T18:15:45+09:00"
   },
   "ksneo": {
    "id": "ksneo",
@@ -747,48 +745,45 @@
   },
   "kspghan": {
    "id": "kspghan",
-   "run_at": "2026-12-10T16:39:33+09:00",
+   "run_at": "2026-12-11T18:17:03+09:00",
    "boards": [
     {
      "url": "https://www.pghn.org",
      "name": "Pediatric Gastroenterology, Hepatology & Nutrition",
      "source": "journal",
-     "pages": 1,
-     "rows": 15,
-     "matched": 1,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:39:33+09:00"
   },
   "kps": {
    "id": "kps",
-   "run_at": "2026-12-10T16:39:27+09:00",
+   "run_at": "2026-12-11T18:16:50+09:00",
    "boards": [
     {
      "url": "https://www.e-cep.org",
      "name": "Clinical and Experimental Pediatrics (구 Korean J Pediatr)",
      "source": "journal",
-     "pages": 1,
-     "rows": 20,
-     "matched": 8,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
-     "routed": {
-      "kspe": 1,
-      "kspghan": 1
-     }
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
+     "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:39:27+09:00"
   },
@@ -832,7 +827,7 @@
   },
   "kapard": {
    "id": "kapard",
-   "run_at": "2026-12-10T16:39:30+09:00",
+   "run_at": "2026-12-11T18:17:00+09:00",
    "boards": [
     {
      "url": "https://www.kapard.or.kr/community/guide.php",
@@ -850,7 +845,7 @@
    "file_dates": 0,
    "file_kinds": 0,
    "ok": true,
-   "last_ok": "2026-12-10T16:39:30+09:00"
+   "last_ok": "2026-12-11T18:17:00+09:00"
   },
   "kspc": {
    "id": "kspc",
@@ -867,23 +862,23 @@
   },
   "kspe": {
    "id": "kspe",
-   "run_at": "2026-12-10T16:39:46+09:00",
+   "run_at": "2026-12-11T18:17:20+09:00",
    "boards": [
     {
      "url": "https://www.e-apem.org",
      "name": "Annals of Pediatric Endocrinology & Metabolism",
      "source": "journal",
-     "pages": 1,
-     "rows": 9,
-     "matched": 4,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:39:46+09:00"
   },
@@ -957,23 +952,23 @@
   },
   "ksgo": {
    "id": "ksgo",
-   "run_at": "2026-12-10T16:40:34+09:00",
+   "run_at": "2026-12-11T18:19:10+09:00",
    "boards": [
     {
      "url": "https://www.ejgo.org",
      "name": "Journal of Gynecologic Oncology",
      "source": "journal",
-     "pages": 1,
-     "rows": 35,
-     "matched": 19,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:40:34+09:00"
   },
@@ -1043,49 +1038,45 @@
   },
   "ksmenop": {
    "id": "ksmenop",
-   "run_at": "2026-12-10T16:40:41+09:00",
+   "run_at": "2026-12-11T18:19:50+09:00",
    "boards": [
     {
      "url": "https://www.e-jmm.org",
      "name": "Journal of Menopausal Medicine",
      "source": "journal",
-     "pages": 1,
-     "rows": 10,
-     "matched": 4,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
      "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:40:41+09:00"
   },
   "ksog": {
    "id": "ksog",
-   "run_at": "2026-12-10T16:40:04+09:00",
+   "run_at": "2026-12-11T18:18:00+09:00",
    "boards": [
     {
      "url": "https://www.ogscience.org",
      "name": "Obstetrics & Gynecology Science",
      "source": "journal",
-     "pages": 1,
-     "rows": 14,
-     "matched": 7,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
-     "routed": {
-      "ksgo": 2,
-      "kses": 2,
-      "kscrh": 1
-     }
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
+     "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:40:04+09:00"
   },
@@ -1117,29 +1108,27 @@
   },
   "kosar": {
    "id": "kosar",
-   "run_at": "2026-12-10T16:40:19+09:00",
+   "run_at": "2026-12-11T18:18:50+09:00",
    "boards": [
     {
      "url": "https://www.eCERM.org",
      "name": "Clinical and Experimental Reproductive Medicine",
      "source": "journal",
-     "pages": 1,
-     "rows": 7,
-     "matched": 5,
+     "pages": 0,
+     "rows": 0,
+     "matched": 0,
      "new": 0,
      "members_only": 0,
-     "error": null,
-     "routed": {
-      "ksfp": 4
-     }
+     "error": "Europe PMC 접속 실패 (HTTP 503)",
+     "routed": {}
     }
    ],
-   "error": null,
-   "ok": true,
+   "error": "게시판 접속 실패 (일시적일 수 있음, 다음 수집 때 다시 시도)",
+   "ok": false,
    "journal_only": true,
    "last_ok": "2026-12-10T16:40:19+09:00"
   }
  },
- "updated": "2026-12-10T16:41:58+09:00",
- "requests": 92
+ "updated": "2026-12-11T18:22:10+09:00",
+ "requests": 127
 }
