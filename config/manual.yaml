@@ -219,6 +219,17 @@
   date: "2024"
 
 # ── 대한상부위장관·헬리코박터학회 (kchugr) — 교육공간 > 가이드라인(https://www.hpylori.or.kr/content/education/guide.php) 중 학회 자체 지침 ──
+#    2026-12-13부터 가이드라인 메뉴가 로그인을 요구함 → 학회지(KJHUGR, open access)에 학회 명의로 실린 지침을 등록
+- society: kchugr
+  title: "Evidence-Based Guidelines for the Diagnosis and Treatment of Helicobacter pylori Infection in Korea: 2025 Revised Edition"
+  url: https://doi.org/10.7704/kjhugr.2026.0029
+  date: "2026-06"   # Korean J Helicobacter Up Gastrointest Res 2026;26(2):164-188 (PMID 42316523). 소화기학회지 2026;86(3):156-192에도 게재(ksg 수집분)
+  added: "2026-12-13"
+- society: kchugr
+  title: "Practice Guidelines for the Diagnosis and Treatment of Subepithelial Lesions Observed in Upper Gastrointestinal Endoscopy"
+  url: https://doi.org/10.7704/kjhugr.2025.0020
+  date: "2025-09"   # Korean J Helicobacter Up Gastrointest Res 2025;25(3):234-250 (PMID 40935624)
+  added: "2026-12-13"
 - society: kchugr
   title: "위염 임상진료지침"
   url: https://www.helicojournal.org/journal/view.php?number=838
