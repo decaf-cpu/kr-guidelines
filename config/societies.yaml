@@ -125,7 +125,7 @@
   boards: []
   enabled: false
   manual: true          # 자동 수집 대신 config/manual.yaml에 손으로 등록
-  manual_checked: "2026-12-13"   # 수동 등록 목록을 마지막으로 확인한 날
+  manual_checked: "2026-12-22"   # 수동 등록 목록을 마지막으로 확인한 날
   note: "'가이드라인' 메뉴가 로그인을 요구해(2026-12 확인) 학회지(KJHUGR)에 학회 명의로 실린 지침을 수동 등록, 진료지침레터는 회원 전용"
 - id: ksnm
   name: 대한소화기기능성질환·운동학회
@@ -383,7 +383,7 @@
       dedicated: true
   enabled: false
   manual: true          # 자동 수집 대신 config/manual.yaml에 손으로 등록
-  manual_checked: "2026-12-13"   # 수동 등록 목록을 마지막으로 확인한 날
+  manual_checked: "2026-12-22"   # 수동 등록 목록을 마지막으로 확인한 날
   note: 웹 방화벽이 자동 접속을 차단함 (진료지침 페이지 medical/sub01.html)
 
 # ───────────── 류마티스 ─────────────
@@ -486,7 +486,7 @@
   division: 소아청소년
   enabled: false
   manual: true          # 자동 수집 대신 config/manual.yaml에 손으로 등록
-  manual_checked: "2026-12-13"   # 수동 등록 목록을 마지막으로 확인한 날
+  manual_checked: "2026-12-22"   # 수동 등록 목록을 마지막으로 확인한 날
   note: 자동 접속이 막혀(robots.txt·웹 방화벽) '지침' 게시판의 국내 분류 지침을 수동 등록
   boards: []
 - id: ksneo
